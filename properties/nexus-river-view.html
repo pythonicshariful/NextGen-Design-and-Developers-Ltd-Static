@@ -1,0 +1,1135 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <script>document.documentElement.setAttribute('data-theme', 'dark');</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <title>Nexus River View – NextGen Design & Developers Ltd.</title>
+  <meta name="description" content="Modhu Haji River View Housing, Arshinagar, Keraniganj, Dhaka. A large 3-tower residential development near Arshinagar.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://pythonicshariful.github.io/NextGen-Design-and-Developers-Ltd-Static/properties/nexus-river-view.html">
+  
+  <link rel="icon" type="image/webp" href="../assets/images/fav.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/bootstrap.min.css">
+  <link rel="stylesheet" href="../assets/css/all.min.css">
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="../assets/css/nddl-main.css?v=2.1">
+
+  <style>
+    :root {
+      --dark-glass: rgba(12, 15, 23, 0.45);
+      --card-glass: rgba(255, 255, 255, 0.025);
+      --border-glass: rgba(255, 255, 255, 0.06);
+      --gold-glow: rgba(201, 168, 76, 0.25);
+      --glow-light: rgba(201, 168, 76, 0.08);
+      --font-outfit: 'Outfit', sans-serif;
+    }
+
+    body {
+      background-color: var(--bg-deep) !important;
+      color: var(--text-primary);
+      font-family: var(--font-outfit);
+      overflow-x: hidden;
+    }
+
+    /* ── Ambient Background Glow Spheres ── */
+    .glow-canvas {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 0;
+      overflow: hidden;
+    }
+    .glow-sphere {
+      position: absolute;
+      border-radius: 50%;
+      background: radial-gradient(circle, var(--gold-glow) 0%, rgba(201,168,76,0) 70%);
+      filter: blur(120px);
+      mix-blend-mode: screen;
+      opacity: 0.45;
+      animation: floatGlow 12s infinite alternate ease-in-out;
+    }
+    [data-theme="light"] .glow-sphere {
+      mix-blend-mode: multiply;
+      opacity: 0.12;
+    }
+    .sphere-1 {
+      top: 15%;
+      left: -10%;
+      width: 500px;
+      height: 500px;
+    }
+    .sphere-2 {
+      top: 55%;
+      right: -15%;
+      width: 600px;
+      height: 600px;
+      animation-delay: -4s;
+    }
+    .sphere-3 {
+      bottom: 5%;
+      left: 15%;
+      width: 450px;
+      height: 450px;
+      animation-delay: -8s;
+      background: radial-gradient(circle, rgba(99,102,241,0.2) 0%, rgba(99,102,241,0) 70%);
+    }
+
+    @keyframes floatGlow {
+      0% { transform: translateY(0) scale(1); }
+      100% { transform: translateY(-40px) scale(1.1); }
+    }
+
+    /* ── Parallax Hero Section ── */
+    .property-hero {
+      position: relative;
+      min-height: 550px;
+      display: flex;
+      align-items: flex-end;
+      overflow: hidden;
+      background: #07090d;
+      z-index: 1;
+    }
+    .property-hero-bg {
+      position: absolute;
+      inset: 0;
+      background-size: cover;
+      background-position: center;
+      transform: scale(1.05);
+      will-change: transform;
+      transition: transform 0.5s ease-out;
+    }
+    .property-hero-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(7,9,13,0.2) 0%, rgba(7,9,13,0.7) 45%, #07090d 100%);
+    }
+    .property-hero-content {
+      position: relative;
+      z-index: 2;
+      padding: 140px 0 64px;
+      width: 100%;
+    }
+    .property-badge {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: #07090d;
+      background: var(--gold);
+      padding: 8px 18px;
+      border-radius: 50px;
+      margin-bottom: 20px;
+      box-shadow: 0 10px 25px rgba(201,168,76,0.3);
+    }
+    .property-title {
+      font-size: clamp(2.4rem, 6vw, 4rem);
+      font-weight: 800;
+      color: var(--text-primary) !important;
+      line-height: 1.1;
+      margin-bottom: 14px;
+      text-shadow: 0 5px 15px rgba(0,0,0,0.5);
+    }
+    .property-location {
+      font-size: 1.15rem;
+      color: rgba(241,237,228,0.85);
+      margin-bottom: 32px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .property-location i {
+      color: var(--gold);
+      font-size: 18px;
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); opacity: 1; }
+      50% { transform: scale(1.15); opacity: 0.8; }
+    }
+
+    /* Breadcrumbs */
+    .breadcrumb-nddl {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    .breadcrumb-nddl li { font-size: 13px; color: var(--text-muted); }
+    .breadcrumb-nddl li a { color: var(--text-muted); text-decoration: none; transition: color 0.3s; }
+    .breadcrumb-nddl li a:hover { color: var(--gold); }
+    .breadcrumb-nddl li.active { color: var(--gold); font-weight: 600; }
+    .breadcrumb-nddl .sep { color: var(--text-faint); font-size: 10px; }
+
+    /* ── Main Section ── */
+    .detail-section {
+      background: transparent;
+      padding: 40px 0 100px;
+      position: relative;
+      z-index: 1;
+    }
+
+    /* 3D Main Image Frame (Swiper Gallery) */
+    .main-image-card-wrap {
+      perspective: 1500px;
+      margin-bottom: 50px;
+    }
+    .main-image-card {
+      background: var(--card-glass);
+      border: 1px solid var(--border-glass);
+      border-radius: 20px;
+      padding: 16px;
+      box-shadow: 0 30px 60px rgba(0,0,0,0.4), 0 0 40px rgba(201,168,76,0.03);
+      transform-style: preserve-3d;
+      transition: box-shadow 0.5s ease;
+    }
+    .main-image-card:hover {
+      box-shadow: 0 40px 80px rgba(0,0,0,0.5), 0 0 50px rgba(201,168,76,0.1);
+    }
+    
+    /* Swiper Styling */
+    .property-gallery-slider {
+      width: 100%;
+      border-radius: 14px;
+      overflow: hidden;
+      position: relative;
+      transform: translateZ(20px);
+      box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+    }
+    .property-gallery-slider img {
+      width: 100%;
+      display: block;
+      object-fit: cover;
+      max-height: 550px;
+    }
+    .swiper-button-next, .swiper-button-prev {
+      color: var(--gold) !important;
+      width: 44px;
+      height: 44px;
+      background: rgba(7, 9, 13, 0.7);
+      backdrop-filter: blur(8px);
+      border: 1px solid var(--border-glass);
+      border-radius: 50%;
+      transition: all 0.3s ease;
+    }
+    .swiper-button-next:after, .swiper-button-prev:after {
+      font-size: 16px !important;
+      font-weight: 700;
+    }
+    .swiper-button-next:hover, .swiper-button-prev:hover {
+      background: var(--gold);
+      color: #07090d !important;
+      box-shadow: 0 0 15px var(--gold-glow);
+    }
+    .swiper-pagination-bullet-active {
+      background: var(--gold) !important;
+      width: 24px !important;
+      border-radius: 4px !important;
+      box-shadow: 0 0 10px var(--gold-glow);
+    }
+    .swiper-pagination-bullet {
+      background: #fff;
+      opacity: 0.5;
+      transition: all 0.3s ease;
+    }
+
+    /* Section Subheadings */
+    .specs-title {
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-top: 20px;
+      margin-bottom: 32px;
+      position: relative;
+      padding-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .specs-title::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 60px;
+      height: 3px;
+      background: var(--gold);
+      border-radius: 2px;
+      box-shadow: 0 0 10px var(--gold-glow);
+    }
+
+    /* 3D Tilting Spec Grid with spotlight */
+    .specs-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 24px;
+      margin-bottom: 60px;
+      perspective: 1200px;
+    }
+    .spec-card {
+      background: var(--card-glass);
+      border: 1px solid var(--border-glass);
+      border-radius: 16px;
+      padding: 24px;
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      transform-style: preserve-3d;
+      transition: border-color 0.4s ease, background 0.4s ease;
+      backdrop-filter: blur(12px);
+      position: relative;
+      overflow: hidden;
+    }
+    .spec-card::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(150px circle at var(--mouse-x, 50%) var(--mouse-y, 50%), rgba(201,168,76,0.06), transparent 80%);
+      pointer-events: none;
+    }
+    .spec-card:hover {
+      border-color: rgba(201,168,76,0.3);
+      background: rgba(201,168,76,0.02);
+    }
+    .spec-icon {
+      font-size: 24px;
+      color: var(--gold);
+      width: 52px;
+      height: 52px;
+      background: rgba(201,168,76,0.07);
+      border: 1px solid rgba(201,168,76,0.15);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      transform: translateZ(25px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+      transition: all 0.3s ease;
+    }
+    .spec-card:hover .spec-icon {
+      background: var(--gold);
+      color: #07090d;
+      transform: translateZ(35px) scale(1.05);
+      box-shadow: 0 10px 25px rgba(201,168,76,0.4);
+    }
+    .spec-info {
+      display: flex;
+      flex-direction: column;
+      transform: translateZ(15px);
+    }
+    .spec-label {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--text-muted);
+      margin-bottom: 6px;
+    }
+    .spec-val {
+      font-size: 16px;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+
+    /* Construction Progress Milestones Tracker */
+    .construction-tracker-card {
+      background: var(--card-glass);
+      border: 1px solid var(--border-glass);
+      backdrop-filter: blur(12px);
+      border-radius: 20px;
+      padding: 44px 40px;
+      margin-bottom: 60px;
+      box-shadow: 0 25px 50px rgba(0,0,0,0.3);
+      position: relative;
+      overflow: hidden;
+    }
+    .construction-tracker-card::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(400px circle at var(--mouse-x, 50%) var(--mouse-y, 50%), rgba(201,168,76,0.04), transparent 80%);
+      pointer-events: none;
+    }
+    .progress-bar-container {
+      position: relative;
+      height: 6px;
+      background: rgba(255,255,255,0.06);
+      border-radius: 10px;
+      margin: 48px 0;
+    }
+    .progress-bar-fill {
+      position: absolute;
+      left: 0;
+      top: 0;
+      height: 100%;
+      background: linear-gradient(90deg, #dfbc5d, var(--gold));
+      border-radius: 10px;
+      box-shadow: 0 0 20px var(--gold-glow);
+      width: 0%; /* Animated via script */
+      transition: width 2s cubic-bezier(0.19, 1, 0.22, 1);
+    }
+    .tracker-steps {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      top: -15px;
+    }
+    .tracker-step {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      position: relative;
+    }
+    .step-dot {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: #0f131a;
+      border: 2px solid rgba(255,255,255,0.12);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: rgba(255,255,255,0.25);
+      font-size: 13px;
+      transition: all 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      box-shadow: 0 0 0 6px rgba(7,9,13,0.9);
+      z-index: 2;
+    }
+    .tracker-step.active .step-dot {
+      border-color: var(--gold);
+      background: var(--gold);
+      color: #07090d;
+      box-shadow: 0 0 20px var(--gold-glow), 0 0 0 6px rgba(7,9,13,0.9);
+      transform: scale(1.1);
+    }
+    .step-label {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-muted);
+      margin-top: 12px;
+      position: absolute;
+      white-space: nowrap;
+      top: 36px;
+      transition: color 0.6s ease, transform 0.6s ease;
+    }
+    .tracker-step.active .step-label {
+      color: var(--text-primary);
+      transform: translateY(2px);
+    }
+
+    /* Glassmorphic Description Card */
+    .description-card {
+      background: var(--card-glass);
+      border: 1px solid var(--border-glass);
+      backdrop-filter: blur(12px);
+      border-radius: 20px;
+      padding: 40px;
+      margin-bottom: 50px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+      position: relative;
+      overflow: hidden;
+    }
+    .description-card::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(350px circle at var(--mouse-x, 50%) var(--mouse-y, 50%), rgba(201,168,76,0.04), transparent 80%);
+      pointer-events: none;
+    }
+    .description-text {
+      color: var(--text-primary);
+      line-height: 1.9;
+      font-size: 1.05rem;
+      margin: 0;
+    }
+
+    /* ── Widescreen Glass Sidebar Form ── */
+    .sidebar-sticky {
+      position: sticky;
+      top: 110px;
+      z-index: 10;
+    }
+    .inquiry-card {
+      background: var(--bg-glass-strong);
+      border: 1px solid var(--border);
+      backdrop-filter: blur(24px);
+      border-radius: 24px;
+      padding: 40px 32px;
+      box-shadow: var(--shadow-md);
+      position: relative;
+      overflow: hidden;
+    }
+    .inquiry-card::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(400px circle at var(--mouse-x, 50%) var(--mouse-y, 50%), rgba(201,168,76,0.06), transparent 80%);
+      pointer-events: none;
+      z-index: 1;
+    }
+    .inquiry-title {
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: 10px;
+      letter-spacing: -0.02em;
+    }
+    .inquiry-subtitle {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      line-height: 1.5;
+      margin-bottom: 30px;
+    }
+    .form-group-nddl {
+      margin-bottom: 24px;
+      position: relative;
+    }
+    .form-group-nddl label {
+      display: block;
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      margin-bottom: 10px;
+      transition: color 0.3s;
+    }
+    .form-group-nddl:focus-within label {
+      color: var(--gold);
+    }
+    .form-input-nddl {
+      width: 100%;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 18px;
+      color: var(--text-primary);
+      font-size: 0.95rem;
+      transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+    }
+    .form-input-nddl:focus {
+      background: var(--bg-glass);
+      border-color: var(--gold);
+      outline: none;
+      box-shadow: 0 0 20px rgba(201, 168, 76, 0.15);
+      transform: translateY(-1px);
+    }
+    
+    /* Premium Shine Button */
+    .btn-submit-inquiry {
+      width: 100%;
+      background: linear-gradient(135deg, #dfbc5d 0%, var(--gold) 100%);
+      color: #07090d;
+      border: none;
+      border-radius: 12px;
+      padding: 16px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      font-size: 13px;
+      transition: all 0.4s ease;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      box-shadow: 0 10px 25px rgba(201,168,76,0.2);
+      position: relative;
+      overflow: hidden;
+      z-index: 2;
+    }
+    .btn-submit-inquiry::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -150%;
+      width: 50%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,0.4), transparent);
+      transform: skewX(-25deg);
+      transition: all 0.75s ease;
+    }
+    .btn-submit-inquiry:hover::before {
+      left: 150%;
+      transition: all 0.75s ease;
+    }
+    .btn-submit-inquiry:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 15px 30px rgba(201,168,76,0.35);
+    }
+
+    /* ── Success Overlay Modal ── */
+    .success-modal-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(7,9,13,0.75);
+      backdrop-filter: blur(15px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 99999;
+      animation: fadeIn 0.4s ease forwards;
+    }
+    .success-modal-card {
+      background: rgba(20,25,35,0.9);
+      border: 1px solid var(--border-glass);
+      border-radius: 24px;
+      padding: 50px 40px;
+      text-align: center;
+      max-width: 440px;
+      box-shadow: 0 30px 60px rgba(0,0,0,0.5), 0 0 50px var(--gold-glow);
+      animation: scaleUp 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+    }
+    .success-circle {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      background: var(--gold);
+      color: #07090d;
+      font-size: 36px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 28px;
+      box-shadow: 0 12px 30px rgba(201,168,76,0.45);
+      animation: rotateCheck 0.7s cubic-bezier(0.19, 1, 0.22, 1) forwards;
+    }
+    .success-modal-card h3 {
+      font-size: 1.7rem;
+      font-weight: 700;
+      margin-bottom: 14px;
+      color: var(--text);
+    }
+    .success-modal-card p {
+      color: rgba(241,237,228,0.7);
+      font-size: 0.98rem;
+      line-height: 1.65;
+      margin: 0;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    @keyframes scaleUp {
+      from { transform: scale(0.85); opacity: 0; }
+      to { transform: scale(1); opacity: 1; }
+    }
+    @keyframes rotateCheck {
+      from { transform: rotate(-90deg) scale(0.4); }
+      to { transform: rotate(0) scale(1); }
+    }
+  </style>
+
+  <!-- Dynamic Canonical and OG -->
+  <link rel="canonical" href="https://pythonicshariful.github.io/NextGen-Design-and-Developers-Ltd-Static/properties/nexus-river-view.html">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://pythonicshariful.github.io/NextGen-Design-and-Developers-Ltd-Static/properties/nexus-river-view.html">
+  <meta property="og:title" content="Our Properties – NextGen Design & Developers Ltd">
+  <meta property="og:description" content="Browse our curated portfolio of residential and commercial properties across Bangladesh.">
+  <meta property="og:image" content="https://pythonicshariful.github.io/NextGen-Design-and-Developers-Ltd-Static../assets/images/transparent-logo.webp">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Structured Data JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "RealEstateAgent",
+    "name": "NextGen Design & Developers Ltd.",
+    "image": "https://pythonicshariful.github.io/NextGen-Design-and-Developers-Ltd-Static../assets/images/transparent-logo.webp",
+    "url": "https://pythonicshariful.github.io/NextGen-Design-and-Developers-Ltd-Static",
+    "telephone": "+8801617929270, +8801711506612",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Khan Apartments, House-13, Road-15, Dhanmondi, Dhaka-1209, Bangladesh",
+      "addressCountry": "BD"
+    }
+  }
+  </script>
+
+</head>
+<body>
+
+<!-- PRELOADER -->
+<div class="nddl-preloader" id="preloader">
+  <img src="../assets/images/transparent-logo.webp" alt="NDDL Logo" class="loader-logo">
+  <div class="loader-spinner"></div>
+</div>
+
+
+
+
+<!-- Ambient Glow Spheres in background -->
+<div class="glow-canvas">
+  <div class="glow-sphere sphere-1"></div>
+  <div class="glow-sphere sphere-2"></div>
+  <div class="glow-sphere sphere-3"></div>
+</div>
+
+<!-- NDDL Navigation -->
+<nav class="nddl-nav" id="mainNav">
+  <div class="container">
+    <div class="nav-inner">
+      <a href="../index.html" class="nav-logo" aria-label="NDDL Home">
+        <img loading="lazy" decoding="async" src="../assets/images/transparent-logo.webp" alt="NDDL Logo" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+        <span class="nav-logo-text" style="display:none;">N<span>DDL</span></span>
+      </a>
+      <div class="nav-links" role="navigation" aria-label="Main navigation">
+        <a href="../index.html" >Home</a>
+        <a href="../about.html" >About</a>
+        <a href="../properties.html" class="active">Properties</a>
+        <a href="../landowner.html" >Landowner</a>
+        <a href="../referral-program.html" >Referral</a>
+          <a href="../management.html" >Management</a>
+
+
+      </div>
+      <div class="nav-cta d-flex gap-16" style="display:flex!important;gap:12px;align-items:center;">
+        <a href="../contact.html" class="btn-nddl btn-primary" style="padding:10px 22px;font-size:11px;">Get in Touch</a>
+        <button class="nav-hamburger" id="navHamburger" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- Mobile Navigation Drawer -->
+<div class="mobile-nav" id="mobileNav" role="dialog" aria-modal="true" aria-label="Mobile navigation">
+  <button class="mobile-nav-close" id="mobileNavClose" aria-label="Close menu"><i class="fa-solid fa-xmark"></i></button>
+  <a href="../index.html">Home</a>
+  <a href="../about.html">About Us</a>
+  <a href="../properties.html">Properties</a>
+  <a href="../landowner.html">Landowner</a>
+  <a href="../referral-program.html">Referral</a>
+  <a href="../contact.html">Contact</a>
+    <a href="../management.html">Management</a>
+
+
+</div>
+
+<!-- ═══════════════════════════════════════════════
+     PROPERTY HERO
+═══════════════════════════════════════════════ -->
+<section class="property-hero" aria-label="Property hero">
+  <div class="property-hero-bg" id="heroBg" style="background-image: url('../assets/images/projects/nexus-river-view.webp')"></div>
+  <div class="property-hero-overlay"></div>
+  <div class="container">
+    <div class="property-hero-content">
+      <span class="property-badge" data-aos="fade-up">Ongoing</span>
+      <h1 class="property-title" data-aos="fade-up" data-aos-delay="80">Nexus River View</h1>
+      <p class="property-location" data-aos="fade-up" data-aos-delay="160">
+        <i class="fa-solid fa-location-dot"></i>Keraniganj, Dhaka
+      </p>
+      <nav aria-label="Breadcrumb">
+        <ol class="breadcrumb-nddl" data-aos="fade-up" data-aos-delay="240">
+          <li><a href="../index.html">Home</a></li>
+          <li class="sep"><i class="fa-solid fa-chevron-right" style="font-size:9px;"></i></li>
+          <li><a href="../properties.html">Properties</a></li>
+          <li class="sep"><i class="fa-solid fa-chevron-right" style="font-size:9px;"></i></li>
+          <li class="active">Nexus River View</li>
+        </ol>
+      </nav>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════
+     PROPERTY DETAILS SECTION
+═══════════════════════════════════════════════ -->
+<section class="detail-section">
+  <div class="container">
+    <div class="row">
+      <!-- Left Column: Details -->
+      <div class="col-lg-8" data-aos="fade-right">
+        
+        <!-- 3D Swiper Image Slider Gallery -->
+        <div class="main-image-card-wrap">
+          <div class="main-image-card" data-tilt data-tilt-max="4" data-tilt-glare data-tilt-max-glare="0.2" data-tilt-perspective="1500">
+            <div class="swiper property-gallery-slider">
+              <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                  <img loading="lazy" decoding="async" src="../assets/images/projects/nexus-river-view.webp" alt="Nexus River View">
+                </div>
+                <div class="swiper-slide">
+                  <img loading="lazy" decoding="async" src="../assets/images/luxury_interior.webp" alt="Penthouse Suite Interior View">
+                </div>
+                <div class="swiper-slide">
+                  <img loading="lazy" decoding="async" src="../assets/images/rooftop_amenity.webp" alt="Luxury Rooftop Pool Area">
+                </div>
+              </div>
+              <div class="swiper-pagination"></div>
+              <div class="swiper-button-next"></div>
+              <div class="swiper-button-prev"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Specifications -->
+        <h2 class="specs-title">Property Specifications</h2>
+        <div class="specs-grid">
+          
+          <div class="spec-card" data-tilt data-tilt-max="12" data-tilt-scale="1.03" data-tilt-glare data-tilt-max-glare="0.25">
+            <div class="spec-icon"><i class="fa-solid fa-location-crosshairs"></i></div>
+            <div class="spec-info">
+              <span class="spec-label">Location</span>
+              <span class="spec-val">Keraniganj, Dhaka</span>
+            </div>
+          </div>
+
+          
+          <div class="spec-card" data-tilt data-tilt-max="12" data-tilt-scale="1.03" data-tilt-glare data-tilt-max-glare="0.25">
+            <div class="spec-icon"><i class="fa-solid fa-maximize"></i></div>
+            <div class="spec-info">
+              <span class="spec-label">Size</span>
+              <span class="spec-val">1300 Sqft</span>
+            </div>
+          </div>
+          
+
+          
+          <div class="spec-card" data-tilt data-tilt-max="12" data-tilt-scale="1.03" data-tilt-glare data-tilt-max-glare="0.25">
+            <div class="spec-icon"><i class="fa-solid fa-bed"></i></div>
+            <div class="spec-info">
+              <span class="spec-label">Bedrooms</span>
+              <span class="spec-val">3 BHK</span>
+            </div>
+          </div>
+          
+
+          
+          <div class="spec-card" data-tilt data-tilt-max="12" data-tilt-scale="1.03" data-tilt-glare data-tilt-max-glare="0.25">
+            <div class="spec-icon"><i class="fa-solid fa-bath"></i></div>
+            <div class="spec-info">
+              <span class="spec-label">Bathrooms</span>
+              <span class="spec-val">3 Baths</span>
+            </div>
+          </div>
+          
+
+          
+          <div class="spec-card" data-tilt data-tilt-max="12" data-tilt-scale="1.03" data-tilt-glare data-tilt-max-glare="0.25">
+            <div class="spec-icon"><i class="fa-solid fa-square-poll-horizontal"></i></div>
+            <div class="spec-info">
+              <span class="spec-label">Land Area</span>
+              <span class="spec-val">24 Kathas</span>
+            </div>
+          </div>
+          
+
+          <div class="spec-card" data-tilt data-tilt-max="12" data-tilt-scale="1.03" data-tilt-glare data-tilt-max-glare="0.25">
+            <div class="spec-icon"><i class="fa-solid fa-building"></i></div>
+            <div class="spec-info">
+              <span class="spec-label">Project Status</span>
+              <span class="spec-val">Ongoing</span>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Construction Milestones Tracker -->
+        <h2 class="specs-title">Construction Milestones</h2>
+        <div class="construction-tracker-card" data-aos="fade-up">
+          <div class="progress-bar-container">
+            <div class="progress-bar-fill" id="progressBarFill"></div>
+            <div class="tracker-steps">
+              <div class="tracker-step" data-progress="15">
+                <div class="step-dot"><i class="fa-solid fa-check"></i></div>
+                <span class="step-label">Foundation</span>
+              </div>
+              <div class="tracker-step" data-progress="35">
+                <div class="step-dot"><i class="fa-solid fa-check"></i></div>
+                <span class="step-label">Superstructure</span>
+              </div>
+              <div class="tracker-step" data-progress="60">
+                <div class="step-dot"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+                <span class="step-label">Brickwork</span>
+              </div>
+              <div class="tracker-step" data-progress="80">
+                <div class="step-dot"><i class="fa-solid fa-paint-roller"></i></div>
+                <span class="step-label">Finishing</span>
+              </div>
+              <div class="tracker-step" data-progress="100">
+                <div class="step-dot"><i class="fa-solid fa-key"></i></div>
+                <span class="step-label">Handover</span>
+              </div>
+            </div>
+          </div>
+          <div class="progress-meta mt-5 d-flex justify-content-between">
+            <span>Overall Construction Progress: <strong class="text-gold" id="completionText">0%</strong></span>
+            <span>Current Stage: <strong class="text-gold">Brickwork & Finishings</strong></span>
+          </div>
+        </div>
+
+        <!-- Description -->
+        <h2 class="specs-title">Project Overview</h2>
+        <div class="description-card">
+          <p class="description-text">Modhu Haji River View Housing, Arshinagar, Keraniganj, Dhaka. A large 3-tower residential development near Arshinagar.</p>
+        </div>
+
+      </div>
+
+      <!-- Right Column: Inquiry Form -->
+      <div class="col-lg-4" data-aos="fade-left" data-aos-delay="100">
+        <div class="sidebar-sticky">
+          <div class="inquiry-card">
+            <h2 class="inquiry-title">Inquire Now</h2>
+            <p class="inquiry-subtitle">Express your interest in Nexus River View and receive detailed project brochures.</p>
+            
+            <form action="mailto:info@nddlbd.com" method="post" enctype="text/plain">
+              <input type="hidden" name="project_name" value="Nexus River View">
+              
+              <div class="form-group-nddl">
+                <label for="inquiryName">Full Name</label>
+                <input type="text" id="inquiryName" name="name" class="form-input-nddl" placeholder="Your Name" required>
+              </div>
+
+              <div class="form-group-nddl">
+                <label for="inquiryEmail">Email Address</label>
+                <input type="email" id="inquiryEmail" name="email" class="form-input-nddl" placeholder="name@example.com" required>
+              </div>
+
+              <div class="form-group-nddl">
+                <label for="inquiryPhone">Mobile Number</label>
+                <input type="tel" id="inquiryPhone" name="phone" class="form-input-nddl" placeholder="+880" required>
+              </div>
+
+              <div class="form-group-nddl">
+                <label for="inquiryMsg">Your Message</label>
+                <textarea id="inquiryMsg" name="message" class="form-input-nddl" rows="4" placeholder="I am interested in this property..." required></textarea>
+              </div>
+
+              <button type="submit" class="btn-submit-inquiry">
+                <i class="fa-solid fa-paper-plane"></i> Send Inquiry
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════
+     NDDL FOOTER
+═══════════════════════════════════════════════ -->
+<footer class="nddl-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand-name">Next<span>Gen</span> NDDL</div>
+        <p class="footer-desc">We are committed to building exceptional properties with innovation, integrity, and a legacy of excellence across Bangladesh.</p>
+        <div class="social-links">
+          <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" class="social-link" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title">Quick Links</div>
+        <div class="footer-links">
+          <a href="../index.html"><i class="fa-solid fa-chevron-right" style="font-size:10px;color:var(--gold);"></i> Home</a>
+          <a href="../about.html"><i class="fa-solid fa-chevron-right" style="font-size:10px;color:var(--gold);"></i> About Us</a>
+          <a href="../properties.html"><i class="fa-solid fa-chevron-right" style="font-size:10px;color:var(--gold);"></i> Properties</a>
+          <a href="../landowner.html"><i class="fa-solid fa-chevron-right" style="font-size:10px;color:var(--gold);"></i> Landowner</a>
+          <a href="../referral-program.html"><i class="fa-solid fa-chevron-right" style="font-size:10px;color:var(--gold);"></i> Referral</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title">Contact Us</div>
+        <div class="footer-contact-info">
+          <div class="footer-contact-item">
+            <i class="fa-solid fa-location-dot"></i>
+            <span>Khan Apartments, House-13, Road-15, Dhanmondi, Dhaka-1209, Bangladesh</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fa-solid fa-phone"></i>
+            <span><a href="tel:+8801617929270, +8801711506612">+8801617929270, +8801711506612</a></span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fa-solid fa-envelope"></i>
+            <span><a href="mailto:info@nddlbd.com">info@nddlbd.com</a></span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>© 2026 NextGen Design & Developers Ltd. All rights reserved.</div>
+    </div>
+  </div>
+</footer>
+
+<script src="../assets/js/bootstrap.bundle.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.0/vanilla-tilt.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script>
+  // Initialize AOS
+  AOS.init({
+    duration: 1000,
+    easing: 'ease-out-quad',
+    once: true,
+    offset: 50
+  });
+
+  // Initialize Swiper Image Gallery
+  const swiper = new Swiper('.property-gallery-slider', {
+    loop: true,
+    effect: 'fade',
+    fadeEffect: { crossFade: true },
+    autoplay: {
+      delay: 5000,
+      disableOnInteraction: false,
+    },
+    pagination: {
+      el: '.swiper-pagination',
+      clickable: true,
+    },
+    navigation: {
+      nextEl: '.swiper-button-next',
+      prevEl: '.swiper-button-prev',
+    },
+  });
+
+  // Parallax Scroll Effect for Hero Background
+  window.addEventListener('scroll', () => {
+    const heroBg = document.getElementById('heroBg');
+    if (heroBg) {
+      const scrollPos = window.pageYOffset;
+      heroBg.style.transform = `translateY(${scrollPos * 0.4}px) scale(1.05)`;
+    }
+  });
+
+  // Interactive Mouse spotlight coordinate track
+  const trackingCards = document.querySelectorAll('.inquiry-card, .spec-card, .construction-tracker-card, .description-card');
+  trackingCards.forEach(card => {
+    card.addEventListener('mousemove', e => {
+      const rect = card.getBoundingClientRect();
+      const x = e.clientX - rect.left;
+      const y = e.clientY - rect.top;
+      card.style.setProperty('--mouse-x', `${x}px`);
+      card.style.setProperty('--mouse-y', `${y}px`);
+    });
+  });
+
+  // Milestone Progress Bar Intersection Observer
+  const tracker = document.querySelector('.construction-tracker-card');
+  if (tracker) {
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          const fill = document.getElementById('progressBarFill');
+          const text = document.getElementById('completionText');
+          const steps = document.querySelectorAll('.tracker-step');
+          
+          // Animate line fill to 72%
+          fill.style.width = '72%';
+          
+          // Animate step nodes active state progressively
+          steps.forEach((step, idx) => {
+            const stepThreshold = parseFloat(step.getAttribute('data-progress'));
+            if (stepThreshold <= 72) {
+              setTimeout(() => {
+                step.classList.add('active');
+              }, idx * 350);
+            }
+          });
+          
+          // Count up percentage text from 0 to 72%
+          let current = 0;
+          const target = 72;
+          const duration = 2000; // 2 seconds
+          const stepTime = Math.abs(Math.floor(duration / target));
+          
+          const timer = setInterval(() => {
+            current++;
+            text.innerText = `${current}%`;
+            if (current >= target) {
+              text.innerText = `${target}%`;
+              clearInterval(timer);
+            }
+          }, stepTime);
+          
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.25 });
+    
+    observer.observe(tracker);
+  }
+
+  // Intercept Inquiry Form Submit for success overlay feedback
+  const inquiryForm = document.querySelector('.inquiry-card form');
+  if (inquiryForm) {
+    inquiryForm.addEventListener('submit', function(e) {
+      e.preventDefault();
+      
+      const successOverlay = document.createElement('div');
+      successOverlay.className = 'success-modal-overlay';
+      successOverlay.innerHTML = `
+        <div class="success-modal-card">
+          <div class="success-circle">
+            <i class="fa-solid fa-check"></i>
+          </div>
+          <h3>Inquiry Submitted!</h3>
+          <p>Your request for Nexus River View has been logged. Our property consultant will contact you with brochures shortly.</p>
+        </div>
+      `;
+      document.body.appendChild(successOverlay);
+      
+      setTimeout(() => {
+        inquiryForm.submit();
+      }, 2200);
+    });
+  }
+
+  // Hamburger menu toggle
+  const navHamburger = document.getElementById('navHamburger');
+  const mobileNav = document.getElementById('mobileNav');
+  const mobileNavClose = document.getElementById('mobileNavClose');
+
+  if (navHamburger && mobileNav && mobileNavClose) {
+    navHamburger.addEventListener('click', () => {
+      mobileNav.classList.add('active');
+    });
+    mobileNavClose.addEventListener('click', () => {
+      mobileNav.classList.remove('active');
+    });
+  }
+</script>
+
+  
+
+<!-- PRELOADER SCRIPT -->
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+    const preloader = document.getElementById('preloader');
+    if (preloader) {
+      preloader.classList.add('fade-out');
+      setTimeout(() => { preloader.style.display = 'none'; }, 600);
+    }
+  });
+</script>
+
+
+<!-- Floating WhatsApp Icon -->
+<a href="https://wa.me/8801711506612" target="_blank" class="floating-whatsapp" aria-label="Chat with us on WhatsApp">
+  <i class="fab fa-whatsapp"></i>
+</a>
+
+</body>
+</html>

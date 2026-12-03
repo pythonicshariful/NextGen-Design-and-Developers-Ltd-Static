@@ -1,0 +1,1189 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <script>document.documentElement.setAttribute('data-theme', 'dark');</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <title>Referral Program – NextGen Design & Developers Ltd - Referral Program</title>
+  <meta name="description" content="Earn rewards by referring friends and family to our exclusive real estate properties.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://pythonicshariful.github.io/NextGen-Design-and-Developers-Ltd-Static/referral-program.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Referral Program - NextGen Design & Developers Ltd">
+  <meta property="og:description" content="Refer buyers to NDDL and earn up to 1% commission on property sales.">
+  <meta property="og:site_name" content="NextGen Design & Developers Ltd">
+  <link rel="icon" type="image/webp" href="assets/images/fav.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/css/all.min.css">
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+  <link rel="stylesheet" href="assets/css/nddl-main.css?v=2.1">
+  <style>
+    /* ── Page Hero ─────────────────────────────────────── */
+    .referral-hero {
+      position: relative;
+      min-height: 500px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      overflow: hidden;
+      padding: 140px 0 90px;
+    }
+    .referral-hero-bg {
+      position: absolute;
+      inset: 0;
+      background-image: url('assets/images/referral-hero-ai.png');
+      background-size: cover;
+      background-position: center;
+      transform: scale(1.03);
+      transition: transform 8s ease;
+    }
+    .referral-hero:hover .referral-hero-bg { transform: scale(1); }
+    .referral-hero-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, rgba(7,9,13,0.90) 0%, rgba(7,9,13,0.70) 60%, rgba(201,168,76,0.20) 100%);
+      backdrop-filter: blur(2px);
+    }
+    .referral-hero-content { position: relative; z-index: 2; }
+    .referral-hero .breadcrumb-wrap {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      margin-bottom: 18px;
+      font-size: 13px;
+      letter-spacing: 0.06em;
+      color: var(--text-muted);
+    }
+    .referral-hero .breadcrumb-wrap a { color: var(--gold); text-decoration: none; }
+    .referral-hero .breadcrumb-wrap a:hover { opacity: .8; }
+    .referral-hero .breadcrumb-wrap i { font-size: 9px; color: var(--gold); }
+    .referral-hero h1 {
+      font-size: clamp(2.5rem, 5vw, 4rem);
+      font-weight: 800;
+      color: var(--text-primary);
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+      margin-bottom: 18px;
+    }
+    .referral-hero h1 span { color: var(--gold); }
+    .referral-hero .hero-subtitle {
+      font-size: clamp(1rem, 2vw, 1.18rem);
+      color: var(--text-muted);
+      max-width: 580px;
+      margin: 0 auto;
+      line-height: 1.8;
+    }
+
+    /* ── Overview ──────────────────────────────────────── */
+    .overview-section { padding: 96px 0; background: var(--bg-deep); }
+    .overview-img-frame {
+      position: relative;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: var(--shadow-lg);
+    }
+    .overview-img-frame img {
+      width: 100%;
+      height: 500px;
+      object-fit: cover;
+      border-radius: 20px;
+      display: block;
+      transition: transform 0.6s ease;
+    }
+    .overview-img-frame:hover img { transform: scale(1.04); }
+    .overview-img-frame .frame-badge {
+      position: absolute;
+      bottom: 28px;
+      left: 28px;
+      z-index: 3;
+      background: linear-gradient(135deg, var(--gold) 0%, var(--gold-dark) 100%);
+      color: #07090d;
+      font-weight: 800;
+      font-size: 13px;
+      padding: 12px 24px;
+      border-radius: 10px;
+      letter-spacing: 0.05em;
+      box-shadow: 0 8px 30px rgba(201,168,76,0.4);
+    }
+    .overview-img-frame .frame-stat {
+      position: absolute;
+      top: 28px;
+      right: 24px;
+      z-index: 3;
+      background: rgba(7,9,13,0.92);
+      border: 1px solid var(--border-gold);
+      border-radius: 16px;
+      padding: 18px 24px;
+      text-align: center;
+      backdrop-filter: blur(10px);
+    }
+    .overview-img-frame .frame-stat .stat-num {
+      font-size: 2.2rem;
+      font-weight: 900;
+      color: var(--gold);
+      line-height: 1;
+    }
+    .overview-img-frame .frame-stat .stat-lbl {
+      font-size: 11px;
+      color: var(--text-muted);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-top: 4px;
+    }
+    .benefit-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 20px; }
+    .benefit-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+    }
+    .benefit-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 14px;
+      background: var(--gold-glow);
+      border: 1px solid var(--border-gold);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--gold);
+      font-size: 18px;
+      flex-shrink: 0;
+      transition: all .35s;
+    }
+    .benefit-list li:hover .benefit-icon {
+      background: var(--gold);
+      color: #07090d;
+      transform: scale(1.08);
+    }
+    .benefit-text strong {
+      display: block;
+      color: var(--text-primary);
+      font-weight: 700;
+      font-size: 16px;
+      margin-bottom: 4px;
+    }
+    .benefit-text span {
+      font-size: 14px;
+      color: var(--text-muted);
+      line-height: 1.6;
+    }
+
+    /* ── Reward Tiers ──────────────────────────────────── */
+    .tiers-section {
+      padding: 96px 0;
+      background: var(--bg-dark);
+      position: relative;
+    }
+    .tier-card {
+      background: var(--bg-card);
+      border-radius: 20px;
+      padding: 44px 32px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+      transition: all .4s var(--ease);
+      height: 100%;
+      border: 1px solid var(--border);
+    }
+    .tier-card:hover {
+      transform: translateY(-10px);
+      box-shadow: var(--shadow-lg);
+      background: var(--bg-glass-strong);
+    }
+    .tier-card.silver:hover { border-color: rgba(192,192,192,0.4); }
+    .tier-card.gold-tier {
+      border: 1px solid var(--border-gold);
+      background: rgba(201,168,76,0.06);
+      box-shadow: 0 0 40px rgba(201,168,76,0.12);
+    }
+    .tier-card.gold-tier:hover { box-shadow: 0 0 60px rgba(201,168,76,0.25); border-color: var(--gold); }
+    .tier-card.platinum:hover { border-color: rgba(200,200,255,0.4); }
+    .tier-badge {
+      position: absolute;
+      top: 18px;
+      right: 18px;
+      background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+      color: #07090d;
+      font-size: 10px;
+      font-weight: 800;
+      padding: 6px 16px;
+      border-radius: 50px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+    .tier-icon-wrap {
+      width: 72px;
+      height: 72px;
+      border-radius: 50%;
+      margin: 0 auto 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 28px;
+    }
+    .silver .tier-icon-wrap { background: rgba(192,192,192,0.12); color: silver; }
+    .gold-tier .tier-icon-wrap { background: var(--gold-glow); color: var(--gold); border: 1px solid var(--border-gold); }
+    .platinum .tier-icon-wrap { background: rgba(220,220,255,0.1); color: #c8c8ff; }
+    .tier-name {
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+    .silver .tier-name { color: silver; }
+    .gold-tier .tier-name { color: var(--gold); }
+    .platinum .tier-name { color: #c8c8ff; }
+    .tier-refs {
+      font-size: 13px;
+      color: var(--text-muted);
+      margin-bottom: 20px;
+    }
+    .tier-commission {
+      font-size: 3.2rem;
+      font-weight: 900;
+      line-height: 1;
+      margin-bottom: 6px;
+    }
+    .silver .tier-commission { color: silver; }
+    .gold-tier .tier-commission { color: var(--gold); }
+    .platinum .tier-commission { color: #c8c8ff; }
+    .tier-commission-label {
+      font-size: 12px;
+      color: var(--text-faint);
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      margin-bottom: 28px;
+    }
+    .tier-benefits {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 32px;
+      text-align: left;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .tier-benefits li {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 14px;
+      color: var(--text-muted);
+    }
+    .tier-benefits li i { flex-shrink: 0; }
+    .silver .tier-benefits li i { color: silver; }
+    .gold-tier .tier-benefits li i { color: var(--gold); }
+    .platinum .tier-benefits li i { color: #c8c8ff; }
+    .tier-divider {
+      height: 1px;
+      background: var(--border);
+      margin: 0 0 28px;
+    }
+
+    /* ── How It Works ──────────────────────────────────── */
+    .hiw-section {
+      padding: 96px 0;
+      background: var(--bg-deep);
+    }
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+      position: relative;
+    }
+    .steps-grid::before {
+      content: '';
+      position: absolute;
+      top: 42px;
+      left: calc(12.5% + 12px);
+      right: calc(12.5% + 12px);
+      height: 2px;
+      background: linear-gradient(90deg, var(--gold), rgba(201,168,76,0.2));
+      z-index: 0;
+    }
+    .step-card {
+      text-align: center;
+      position: relative;
+      z-index: 1;
+    }
+    .step-number-wrap {
+      width: 84px;
+      height: 84px;
+      border-radius: 50%;
+      background: var(--bg-card);
+      border: 2px solid var(--border-gold);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 24px;
+      position: relative;
+      transition: all .4s;
+    }
+    .step-card:hover .step-number-wrap {
+      background: var(--gold);
+      border-color: var(--gold);
+      box-shadow: 0 0 40px rgba(201,168,76,0.4);
+      transform: scale(1.08);
+    }
+    .step-number-wrap .step-num {
+      font-size: 24px;
+      font-weight: 900;
+      color: var(--gold);
+      transition: color .4s;
+    }
+    .step-card:hover .step-number-wrap .step-num { color: #07090d; }
+    .step-icon {
+      position: absolute;
+      bottom: -6px;
+      right: -6px;
+      width: 28px;
+      height: 28px;
+      background: var(--gold);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 11px;
+      color: #07090d;
+      border: 2px solid #07090d;
+    }
+    .step-title {
+      font-size: 17px;
+      font-weight: 800;
+      color: var(--text-primary);
+      margin-bottom: 10px;
+    }
+    .step-desc {
+      font-size: 14px;
+      color: var(--text-muted);
+      line-height: 1.65;
+    }
+
+    /* ── Registration Form ─────────────────────────────── */
+    .register-section {
+      padding: 96px 0;
+      background: var(--bg-dark);
+    }
+    .form-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 48px 44px;
+    }
+    .nddl-form-group { margin-bottom: 22px; }
+    .nddl-form-label {
+      display: block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 8px;
+    }
+    .nddl-form-control {
+      width: 100%;
+      background: var(--bg-glass);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 18px;
+      font-size: 14px;
+      color: var(--text-primary);
+      transition: all .3s;
+      outline: none;
+      font-family: inherit;
+    }
+    .nddl-form-control:focus {
+      border-color: var(--gold);
+      box-shadow: 0 0 0 3px var(--gold-glow);
+    }
+    .nddl-form-control option { background: #07090d; color: #f1ede4; }
+    .register-image-wrap {
+      position: relative;
+      border-radius: 20px;
+      overflow: hidden;
+      height: 100%;
+      box-shadow: var(--shadow-lg);
+    }
+    .register-image-wrap img {
+      width: 100%;
+      height: 580px;
+      object-fit: cover;
+      border-radius: 20px;
+      display: block;
+    }
+    .register-image-wrap .img-overlay-text {
+      position: absolute;
+      bottom: 28px;
+      left: 28px;
+      right: 28px;
+      background: rgba(7,9,13,0.90);
+      border: 1px solid var(--border-gold);
+      backdrop-filter: blur(10px);
+      border-radius: 16px;
+      padding: 24px;
+    }
+    .register-image-wrap .img-overlay-text .ot-title {
+      font-size: 17px;
+      font-weight: 800;
+      color: #fff;
+      margin-bottom: 6px;
+    }
+    .register-image-wrap .img-overlay-text .ot-sub {
+      font-size: 13.5px;
+      color: var(--text-muted);
+      line-height: 1.6;
+    }
+    .register-image-wrap .img-overlay-text .ot-cta {
+      display: inline-block;
+      margin-top: 12px;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--gold);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      text-decoration: none;
+    }
+
+    /* ── FAQ ───────────────────────────────────────────── */
+    .faq-section {
+      padding: 96px 0;
+      background: var(--bg-deep);
+    }
+    .faq-accordion {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .faq-item {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow: hidden;
+      transition: border-color .3s;
+    }
+    .faq-item.open { border-color: var(--border-gold); }
+    .faq-question {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 22px 28px;
+      cursor: pointer;
+      user-select: none;
+      transition: background .3s;
+    }
+    .faq-question:hover { background: var(--gold-glow); }
+    .faq-q-text {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--text-primary);
+      line-height: 1.4;
+    }
+    .faq-toggle {
+      width: 36px;
+      height: 36px;
+      background: var(--gold-glow);
+      border: 1px solid var(--border-gold);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--gold);
+      font-size: 13px;
+      flex-shrink: 0;
+      transition: all .35s;
+    }
+    .faq-item.open .faq-toggle {
+      background: var(--gold);
+      color: #07090d;
+      transform: rotate(45deg);
+    }
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height .4s ease, padding .35s ease;
+    }
+    .faq-item.open .faq-answer { max-height: 300px; }
+    .faq-answer-inner {
+      padding: 0 28px 24px;
+      font-size: 15px;
+      color: var(--text-muted);
+      line-height: 1.75;
+      border-top: 1px solid var(--border);
+      padding-top: 18px;
+    }
+
+    /* ── CTA Banner ────────────────────────────────────── */
+    .referral-cta-banner {
+      padding: 80px 0;
+      background: linear-gradient(135deg, rgba(201,168,76,0.12) 0%, rgba(7,9,13,0.98) 50%, rgba(201,168,76,0.08) 100%);
+      border-top: 1px solid var(--border-gold);
+      border-bottom: 1px solid var(--border-gold);
+    }
+    .referral-cta-banner h2 {
+      font-size: clamp(1.8rem, 3.5vw, 2.8rem);
+      font-weight: 800;
+      color: #fff;
+    }
+    .referral-cta-banner h2 em { font-style: normal; color: var(--gold); }
+    .referral-cta-banner p {
+      color: var(--text-muted);
+      font-size: 16px;
+      line-height: 1.7;
+    }
+    .cta-stat-mini {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .cta-stat-mini .stat-val {
+      font-size: 2.4rem;
+      font-weight: 900;
+      color: var(--gold);
+      line-height: 1;
+    }
+    .cta-stat-mini .stat-lbl {
+      font-size: 12px;
+      color: var(--text-muted);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      line-height: 1.4;
+    }
+
+    /* Responsive */
+    @media (max-width: 991px) {
+      .steps-grid { grid-template-columns: repeat(2, 1fr); }
+      .steps-grid::before { display: none; }
+      .overview-img-frame .frame-stat { right: 12px; }
+    }
+    @media (max-width: 767px) {
+      .steps-grid { grid-template-columns: 1fr 1fr; gap: 18px; }
+      .form-card { padding: 32px 22px; }
+      .register-image-wrap { display: none; }
+    }
+    @media (max-width: 480px) {
+      .steps-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+
+  <!-- Dynamic Canonical and OG -->
+  <link rel="canonical" href="https://pythonicshariful.github.io/NextGen-Design-and-Developers-Ltd-Static/referral-program.html">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://pythonicshariful.github.io/NextGen-Design-and-Developers-Ltd-Static/referral-program.html">
+  <meta property="og:title" content="Referral Program – NextGen Design & Developers Ltd">
+  <meta property="og:description" content="Earn rewards by referring friends and family to our exclusive real estate properties.">
+  <meta property="og:image" content="https://pythonicshariful.github.io/NextGen-Design-and-Developers-Ltd-Staticassets/images/transparent-logo.webp">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Structured Data JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "RealEstateAgent",
+    "name": "NextGen Design & Developers Ltd.",
+    "image": "https://pythonicshariful.github.io/NextGen-Design-and-Developers-Ltd-Staticassets/images/transparent-logo.webp",
+    "url": "https://pythonicshariful.github.io/NextGen-Design-and-Developers-Ltd-Static",
+    "telephone": "+8801617929270, +8801711506612",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Khan Apartments, House-13, Road-15, Dhanmondi, Dhaka-1209, Bangladesh",
+      "addressCountry": "BD"
+    }
+  }
+  </script>
+
+</head>
+<body>
+
+<!-- PRELOADER -->
+<div class="nddl-preloader" id="preloader">
+  <img src="assets/images/transparent-logo.webp" alt="NDDL Logo" class="loader-logo">
+  <div class="loader-spinner"></div>
+</div>
+
+
+
+<!-- NDDL Navigation -->
+<nav class="nddl-nav" id="mainNav">
+  <div class="container">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo" aria-label="NDDL Home">
+        <img loading="lazy" decoding="async" src="assets/images/transparent-logo.webp" alt="NDDL Logo" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+        <span class="nav-logo-text" style="display:none;">N<span>DDL</span></span>
+      </a>
+      <div class="nav-links" role="navigation" aria-label="Main navigation">
+        <a href="index.html" >Home</a>
+        <a href="about.html" >About</a>
+        <a href="management.html" >Management</a>
+        <a href="properties.html" >Properties</a>
+        <a href="landowner.html" >Landowner</a>
+        <a href="referral-program.html" class="active">Referral</a>
+      </div>
+      <div class="nav-cta d-flex gap-16" style="display:flex!important;gap:12px;align-items:center;">
+        <a href="contact.html" class="btn-nddl btn-primary" style="padding:10px 22px;font-size:11px;">Get in Touch</a>
+        <button class="nav-hamburger" id="navHamburger" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- Mobile Navigation Drawer -->
+<div class="mobile-nav" id="mobileNav" role="dialog" aria-modal="true" aria-label="Mobile navigation">
+  <button class="mobile-nav-close" id="mobileNavClose" aria-label="Close menu"><i class="fa-solid fa-xmark"></i></button>
+  <a href="index.html" >Home</a>
+  <a href="about.html" >About Us</a>
+  <a href="management.html" >Management</a>
+  <a href="properties.html" >Properties</a>
+  <a href="landowner.html" >Landowner</a>
+  <a href="referral-program.html" style="color:var(--gold)">Referral</a>
+  <a href="contact.html" >Contact</a>
+</div>
+
+<!-- ═══════════════════════════════════════════
+     1. PAGE HERO
+════════════════════════════════════════════ -->
+<section class="referral-hero">
+  <div class="referral-hero-bg"></div>
+  <div class="referral-hero-overlay"></div>
+  <div class="container">
+    <div class="referral-hero-content" data-aos="fade-up" data-aos-duration="800">
+      <div class="breadcrumb-wrap">
+        <a href="index.html">Home</a>
+        <i class="fa-solid fa-chevron-right"></i>
+        <span>Referral Program</span>
+      </div>
+      <h1>Premier Real Estate <span>Referral Program</span></h1>
+      <p class="hero-subtitle">Earn lucrative commissions by introducing buyers to NDDL’s portfolio of luxury residential and commercial properties in Bangladesh.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     2. PROGRAM OVERVIEW
+════════════════════════════════════════════ -->
+<section class="overview-section">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <!-- Left: Image -->
+      <div class="col-lg-6" data-aos="fade-right" data-aos-duration="800">
+        <div class="overview-img-frame">
+          <img src="assets/images/referral-overview-ai.png" alt="NDDL Referral Program — Earn lucrative commissions with every successful property recommendation" loading="lazy">
+          <div class="frame-badge"><i class="fa-solid fa-award me-2"></i>Trusted Referral Network</div>
+          <div class="frame-stat">
+            <div class="stat-num">1%</div>
+            <div class="stat-lbl">Commission Rate</div>
+          </div>
+        </div>
+      </div>
+      <!-- Right: Content -->
+      <div class="col-lg-6" data-aos="fade-left" data-aos-duration="800" data-aos-delay="100">
+        <div class="section-label" style="margin-bottom:14px;">Earn With NDDL</div>
+        <h2 class="section-title" style="margin-bottom:22px;">Turn Your Network Into <em>Lucrative Rewards</em></h2>
+        <p style="color:var(--text-muted);font-size:16px;line-height:1.8;margin-bottom:36px;">
+          NDDL’s Referral Program offers a seamless opportunity for clients, professionals, and property enthusiasts to earn substantial cash commissions by connecting home buyers with Dhaka’s leading real estate developer.
+        </p>
+        <ul class="benefit-list" style="margin-bottom:40px;">
+          <li>
+            <div class="benefit-icon"><i class="fa-solid fa-hand-holding-dollar"></i></div>
+            <div class="benefit-text">
+              <strong>Up to 1% Cash Commission per Sale</strong>
+              <span>Receive direct cash payout based on the total booking value of the referred property upon successful deal completion.</span>
+            </div>
+          </li>
+          <li>
+            <div class="benefit-icon"><i class="fa-solid fa-chart-line"></i></div>
+            <div class="benefit-text">
+              <strong>Uncapped Earning Potential</strong>
+              <span>There is no ceiling on the number of clients you can refer. Multiply your income as your referral portfolio grows.</span>
+            </div>
+          </li>
+          <li>
+            <div class="benefit-icon"><i class="fa-solid fa-shield-heart"></i></div>
+            <div class="benefit-text">
+              <strong>Transparent &amp; Timely Disbursements</strong>
+              <span>Track your referral status in real-time. Payments are executed promptly upon contract signing without hidden deductions.</span>
+            </div>
+          </li>
+        </ul>
+        <a href="#referral-form" class="btn-nddl btn-primary" style="display:inline-flex;align-items:center;gap:10px;">
+          Join Referral Network <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     3. REWARD TIERS
+════════════════════════════════════════════ -->
+<section class="tiers-section">
+  <div class="container">
+    <div class="text-center mb-5" data-aos="fade-up">
+      <div class="section-label">Reward Structure</div>
+      <h2 class="section-title mt-3">Exclusive <em>Tier System</em></h2>
+      <p style="color:var(--text-muted);font-size:15px;max-width:540px;margin:14px auto 0;line-height:1.7;">Unlock higher commission rates and elite member privileges as you complete more successful referrals.</p>
+    </div>
+    <div class="row g-4">
+
+      <!-- Silver Tier -->
+      <div class="col-lg-4" data-aos="fade-up" data-aos-delay="0">
+        <div class="tier-card silver h-100">
+          <div class="tier-icon-wrap">
+            <i class="fa-solid fa-star"></i>
+          </div>
+          <div class="tier-name">Silver Partner</div>
+          <div class="tier-refs">1–2 Successful Referrals</div>
+          <div class="tier-commission">0.5%</div>
+          <div class="tier-commission-label">Commission on Sale Value</div>
+          <div class="tier-divider"></div>
+          <ul class="tier-benefits">
+            <li><i class="fa-solid fa-check-circle"></i> 0.5% cash commission per sale</li>
+            <li><i class="fa-solid fa-check-circle"></i> Direct bank transfer payout</li>
+            <li><i class="fa-solid fa-check-circle"></i> Dedicated referral support</li>
+            <li><i class="fa-solid fa-check-circle"></i> NDDL Partner Certificate</li>
+          </ul>
+          <a href="#referral-form" class="btn-nddl" style="display:inline-block;padding:12px 28px;border:1px solid silver;border-radius:50px;font-size:13px;font-weight:700;color:silver;letter-spacing:0.05em;text-decoration:none;transition:all .3s;" onmouseover="this.style.background='silver';this.style.color='#07090d';" onmouseout="this.style.background='transparent';this.style.color='silver';">Get Started</a>
+        </div>
+      </div>
+
+      <!-- Gold Tier (Featured) -->
+      <div class="col-lg-4" data-aos="fade-up" data-aos-delay="120">
+        <div class="tier-card gold-tier h-100">
+          <span class="tier-badge"><i class="fa-solid fa-fire me-1"></i> Most Popular</span>
+          <div class="tier-icon-wrap">
+            <i class="fa-solid fa-trophy"></i>
+          </div>
+          <div class="tier-name">Gold Partner</div>
+          <div class="tier-refs">3–5 Successful Referrals</div>
+          <div class="tier-commission">0.75%</div>
+          <div class="tier-commission-label">Commission on Sale Value</div>
+          <div class="tier-divider"></div>
+          <ul class="tier-benefits">
+            <li><i class="fa-solid fa-check-circle"></i> 0.75% cash commission per sale</li>
+            <li><i class="fa-solid fa-check-circle"></i> Priority payout processing</li>
+            <li><i class="fa-solid fa-check-circle"></i> Exclusive VIP project preview access</li>
+            <li><i class="fa-solid fa-check-circle"></i> Invitations to NDDL Gala Events</li>
+            <li><i class="fa-solid fa-check-circle"></i> Personal Relationship Manager</li>
+          </ul>
+          <a href="#referral-form" class="btn-nddl btn-primary" style="display:inline-block;padding:13px 32px;font-size:13px;">Join Gold Tier</a>
+        </div>
+      </div>
+
+      <!-- Platinum Tier -->
+      <div class="col-lg-4" data-aos="fade-up" data-aos-delay="240">
+        <div class="tier-card platinum h-100">
+          <div class="tier-icon-wrap">
+            <i class="fa-solid fa-crown"></i>
+          </div>
+          <div class="tier-name">Platinum Elite</div>
+          <div class="tier-refs">5+ Successful Referrals</div>
+          <div class="tier-commission">1.0%</div>
+          <div class="tier-commission-label">Commission + Executive Bonuses</div>
+          <div class="tier-divider"></div>
+          <ul class="tier-benefits">
+            <li><i class="fa-solid fa-check-circle"></i> Maximum 1.0% cash commission</li>
+            <li><i class="fa-solid fa-check-circle"></i> Annual performance bonus rewards</li>
+            <li><i class="fa-solid fa-check-circle"></i> Elite Member recognition badge</li>
+            <li><i class="fa-solid fa-check-circle"></i> All-inclusive VIP hospitality perks</li>
+            <li><i class="fa-solid fa-check-circle"></i> Custom partnership agreements</li>
+          </ul>
+          <a href="#referral-form" class="btn-nddl" style="display:inline-block;padding:12px 28px;border:1px solid rgba(200,200,255,0.4);border-radius:50px;font-size:13px;font-weight:700;color:#c8c8ff;letter-spacing:0.05em;text-decoration:none;transition:all .3s;" onmouseover="this.style.background='rgba(200,200,255,0.1)';" onmouseout="this.style.background='transparent';">Unlock Platinum</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     4. HOW IT WORKS
+════════════════════════════════════════════ -->
+<section class="hiw-section">
+  <div class="container">
+    <div class="text-center mb-5" data-aos="fade-up">
+      <div class="section-label">Simple Process</div>
+      <h2 class="section-title mt-3">How the Program <em>Operates</em></h2>
+      <p style="color:var(--text-muted);font-size:15px;max-width:500px;margin:14px auto 0;line-height:1.7;">Four effortless steps from introducing a client to receiving your commission.</p>
+    </div>
+    <div class="steps-grid">
+
+      <div class="step-card" data-aos="fade-up" data-aos-delay="0">
+        <div class="step-number-wrap">
+          <span class="step-num">01</span>
+          <div class="step-icon"><i class="fa-solid fa-user-plus"></i></div>
+        </div>
+        <div class="step-title">Register</div>
+        <p class="step-desc">Fill in the online referral form below to enroll as an official NDDL referral partner.</p>
+      </div>
+
+      <div class="step-card" data-aos="fade-up" data-aos-delay="100">
+        <div class="step-number-wrap">
+          <span class="step-num">02</span>
+          <div class="step-icon"><i class="fa-solid fa-share-nodes"></i></div>
+        </div>
+        <div class="step-title">Introduce</div>
+        <p class="step-desc">Connect prospective property buyers with our sales team by submitting their contact information.</p>
+      </div>
+
+      <div class="step-card" data-aos="fade-up" data-aos-delay="200">
+        <div class="step-number-wrap">
+          <span class="step-num">03</span>
+          <div class="step-icon"><i class="fa-solid fa-handshake"></i></div>
+        </div>
+        <div class="step-title">Consultation</div>
+        <p class="step-desc">NDDL’s property experts guide your referred client through project walkthroughs and deal closure.</p>
+      </div>
+
+      <div class="step-card" data-aos="fade-up" data-aos-delay="300">
+        <div class="step-number-wrap">
+          <span class="step-num">04</span>
+          <div class="step-icon"><i class="fa-solid fa-sack-dollar"></i></div>
+        </div>
+        <div class="step-title">Payout</div>
+        <p class="step-desc">Once the booking and sale deed are executed, your commission is paid out directly into your account.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     5. CTA MINI BANNER
+════════════════════════════════════════════ -->
+<div class="referral-cta-banner">
+  <div class="container">
+    <div class="row align-items-center gy-4">
+      <div class="col-lg-6" data-aos="fade-right">
+        <h2>Start <em>Earning Commissions</em> With NDDL</h2>
+        <p class="mt-3 mb-0">Join Bangladesh's premier real estate referral network and monetize your professional or personal network.</p>
+      </div>
+      <div class="col-lg-3" data-aos="fade-up" data-aos-delay="100">
+        <div class="cta-stat-mini">
+          <div class="stat-val">2K+</div>
+          <div class="stat-lbl">Active<br>Partners</div>
+        </div>
+      </div>
+      <div class="col-lg-3 text-lg-end" data-aos="fade-left" data-aos-delay="150">
+        <a href="#referral-form" class="btn-nddl btn-primary" style="padding:15px 36px;font-size:14px;">
+          <i class="fa-solid fa-arrow-down me-2"></i>Register Now
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════
+     6. REFERRAL REGISTRATION FORM
+════════════════════════════════════════════ -->
+<section class="register-section" id="referral-form">
+  <div class="container">
+    <div class="text-center mb-5" data-aos="fade-up">
+      <div class="section-label">Get Started</div>
+      <h2 class="section-title mt-3">Register a <em>New Referral</em></h2>
+      <p style="color:var(--text-muted);font-size:15px;max-width:520px;margin:14px auto 0;line-height:1.7;">Provide your details along with the referred buyer's contact information. Our team will verify and initialize tracking within 24 hours.</p>
+    </div>
+    <div class="row g-5 align-items-start">
+
+      <!-- Form -->
+      <div class="col-lg-7" data-aos="fade-right" data-aos-duration="800">
+        <div class="form-card">
+          <form action="contact.html" method="get" novalidate>
+            <div class="row g-3">
+              <div class="col-md-6">
+                <div class="nddl-form-group">
+                  <label class="nddl-form-label" for="rf-fullname">Your Full Name <span style="color:var(--gold)">*</span></label>
+                  <input type="text" id="rf-fullname" name="full_name" class="nddl-form-control" placeholder="Your full name" required>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="nddl-form-group">
+                  <label class="nddl-form-label" for="rf-phone">Your Phone Number <span style="color:var(--gold)">*</span></label>
+                  <input type="tel" id="rf-phone" name="phone" class="nddl-form-control" placeholder="+880 1XXX-XXXXXX" required>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="nddl-form-group">
+                  <label class="nddl-form-label" for="rf-email">Your Email Address <span style="color:var(--gold)">*</span></label>
+                  <input type="email" id="rf-email" name="email" class="nddl-form-control" placeholder="your@email.com" required>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="nddl-form-group">
+                  <label class="nddl-form-label" for="rf-nid">NID / Passport Number <span style="color:var(--gold)">*</span></label>
+                  <input type="text" id="rf-nid" name="nid" class="nddl-form-control" placeholder="NID or Passport number" required>
+                </div>
+              </div>
+              <div class="col-12">
+                <div class="nddl-form-group">
+                  <label class="nddl-form-label" for="rf-type">Relationship to Referred Buyer <span style="color:var(--gold)">*</span></label>
+                  <select id="rf-type" name="referral_type" class="nddl-form-control" required>
+                    <option value="" disabled selected>Select relationship</option>
+                    <option value="friend">Friend / Relative</option>
+                    <option value="colleague">Business / Work Colleague</option>
+                    <option value="client">Client / Customer</option>
+                    <option value="other">Other</option>
+                  </select>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="nddl-form-group">
+                  <label class="nddl-form-label" for="rf-ref-name">Referred Buyer's Name <span style="color:var(--gold)">*</span></label>
+                  <input type="text" id="rf-ref-name" name="referred_name" class="nddl-form-control" placeholder="Name of prospective buyer" required>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="nddl-form-group">
+                  <label class="nddl-form-label" for="rf-ref-phone">Referred Buyer's Phone <span style="color:var(--gold)">*</span></label>
+                  <input type="tel" id="rf-ref-phone" name="referred_phone" class="nddl-form-control" placeholder="+880 1XXX-XXXXXX" required>
+                </div>
+              </div>
+              <div class="col-12" style="margin-top:10px;">
+                <button type="submit" class="btn-nddl btn-primary" style="width:100%;padding:16px;font-size:15px;font-weight:700;display:flex;align-items:center;justify-content:center;gap:10px;">
+                  <i class="fa-solid fa-paper-plane"></i>
+                  Submit Referral Registration
+                </button>
+              </div>
+              <div class="col-12">
+                <p style="font-size:12.5px;color:var(--text-faint);text-align:center;margin:0;line-height:1.6;">
+                  <i class="fa-solid fa-lock me-1" style="color:var(--gold);"></i>
+                  Your data is protected and confidential under NDDL privacy policy.
+                </p>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <!-- Sidebar Image -->
+      <div class="col-lg-5 d-none d-lg-block" data-aos="fade-left" data-aos-duration="800">
+        <div class="register-image-wrap">
+          <img src="assets/images/referral-form-ai.png" alt="NDDL Referral Network — Join our growing community of partners" loading="lazy">
+          <div class="img-overlay-text">
+            <div class="ot-title">Why Partner With NDDL?</div>
+            <div class="ot-sub">As Bangladesh’s trusted developer, NDDL offers transparent terms, fast commission payouts, and lifetime member benefits.</div>
+            <a href="about.html" class="ot-cta">Learn About NDDL <i class="fa-solid fa-arrow-right ms-1" style="font-size:10px;"></i></a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     7. FAQ
+════════════════════════════════════════════ -->
+<section class="faq-section">
+  <div class="container">
+    <div class="text-center mb-5" data-aos="fade-up">
+      <div class="section-label">Common Questions</div>
+      <h2 class="section-title mt-3">Frequently Asked <em>Questions</em></h2>
+      <p style="color:var(--text-muted);font-size:15px;max-width:500px;margin:14px auto 0;line-height:1.7;">Everything you need to know about earning with NDDL. Still have questions? <a href="contact.html" style="color:var(--gold);text-decoration:none;">Contact our team.</a></p>
+    </div>
+    <div class="row justify-content-center">
+      <div class="col-lg-8">
+        <div class="faq-accordion" data-aos="fade-up" data-aos-delay="60">
+
+          <div class="faq-item open">
+            <div class="faq-question">
+              <span class="faq-q-text">How is the referral commission disbursed?</span>
+              <div class="faq-toggle"><i class="fa-solid fa-plus"></i></div>
+            </div>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                Referral payouts are disbursed via direct wire transfer to your bank account or check upon official contract signing and initial deposit receipt. Existing clients can also choose to apply commission credit toward their own property payment schedules.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-question">
+              <span class="faq-q-text">Is there a cap on how many referrals I can make?</span>
+              <div class="faq-toggle"><i class="fa-solid fa-plus"></i></div>
+            </div>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                No, there is no limit. You can introduce as many buyers as you wish. As your number of successful sales increases, you automatically upgrade to Silver, Gold, and Platinum tiers with higher commission percentages.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-question">
+              <span class="faq-q-text">When is my referral commission confirmed?</span>
+              <div class="faq-toggle"><i class="fa-solid fa-plus"></i></div>
+            </div>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                Commissions are locked and confirmed as soon as the referred buyer completes the booking registration and executes the property purchase agreement with NDDL.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-question">
+              <span class="faq-q-text">Who can register as an NDDL Referral Partner?</span>
+              <div class="faq-toggle"><i class="fa-solid fa-plus"></i></div>
+            </div>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                The program is open to everyone — including existing apartment owners, corporate professionals, real estate agents, NRB citizens, and individuals looking for passive revenue streams.
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     NDDL FOOTER
+════════════════════════════════════════════ -->
+<footer class="nddl-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand-name">Next<span>Gen</span> NDDL</div>
+        <p class="footer-desc">Building exceptional homes and commercial spaces across Bangladesh with innovation, integrity, and a legacy of excellence.</p>
+        <div class="social-links">
+          <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" class="social-link" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title">Quick Links</div>
+        <div class="footer-links">
+          <a href="index.html"><i class="fa-solid fa-chevron-right" style="font-size:10px;color:var(--gold);"></i> Home</a>
+          <a href="about.html"><i class="fa-solid fa-chevron-right" style="font-size:10px;color:var(--gold);"></i> About Us</a>
+          <a href="properties.html"><i class="fa-solid fa-chevron-right" style="font-size:10px;color:var(--gold);"></i> Properties</a>
+          <a href="landowner.html"><i class="fa-solid fa-chevron-right" style="font-size:10px;color:var(--gold);"></i> Landowner</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title">Services</div>
+        <div class="footer-links">
+          <a href="referral-program.html"><i class="fa-solid fa-chevron-right" style="font-size:10px;color:var(--gold);"></i> Referral Program</a>
+          <a href="contact.html"><i class="fa-solid fa-chevron-right" style="font-size:10px;color:var(--gold);"></i> Contact Us</a>
+          <a href="#"><i class="fa-solid fa-chevron-right" style="font-size:10px;color:var(--gold);"></i> Privacy Policy</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title">Get in Touch</div>
+        <div class="footer-contact-item">
+          <i class="fa-solid fa-location-dot footer-contact-icon"></i>
+          <span>Khan Apartments, House-13, Road-15, Dhanmondi, Dhaka-1209, Bangladesh</span>
+        </div>
+        <div class="footer-contact-item">
+          <i class="fa-solid fa-phone footer-contact-icon"></i>
+          <span><a href="tel:+8801617929270, +8801711506612">+8801617929270, +8801711506612</a></span>
+        </div>
+        <div class="footer-contact-item">
+          <i class="fa-solid fa-envelope footer-contact-icon"></i>
+          <span><a href="mailto:info@nddlbd.com">info@nddlbd.com</a></span>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copy">© 2026 NextGen Design &amp; Developers Ltd. All rights reserved.</p>
+      <div class="footer-legal">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ═══════════════════════════════════════════
+     NDDL SCRIPTS
+════════════════════════════════════════════ -->
+<script src="assets/js/jquery.min.js"></script>
+<script src="assets/js/bootstrap.bundle.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  // Initialize AOS
+  AOS.init({ duration: 700, once: true, easing: 'ease-out-cubic', offset: 60 });
+
+  // Navbar scroll effect
+  const nav = document.getElementById('mainNav');
+  window.addEventListener('scroll', () => {
+    nav.classList.toggle('nav-scrolled', window.scrollY > 50);
+  });
+
+  // Mobile nav
+  const hamburger = document.getElementById('navHamburger');
+  const mobileNav = document.getElementById('mobileNav');
+  const mobileClose = document.getElementById('mobileNavClose');
+  if (hamburger && mobileNav) {
+    hamburger.addEventListener('click', () => {
+      mobileNav.classList.add('open');
+      hamburger.classList.add('open');
+      hamburger.setAttribute('aria-expanded', 'true');
+      document.body.style.overflow = 'hidden';
+    });
+    const closeMobile = () => {
+      mobileNav.classList.remove('open');
+      hamburger.classList.remove('open');
+      hamburger.setAttribute('aria-expanded', 'false');
+      document.body.style.overflow = '';
+    };
+    if (mobileClose) mobileClose.addEventListener('click', closeMobile);
+    mobileNav.querySelectorAll('a').forEach(a => a.addEventListener('click', closeMobile));
+  }
+
+  // FAQ Accordion
+  document.querySelectorAll('.faq-question').forEach(question => {
+    question.addEventListener('click', () => {
+      const item = question.closest('.faq-item');
+      const isOpen = item.classList.contains('open');
+      // Close all
+      document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+      // Toggle clicked
+      if (!isOpen) item.classList.add('open');
+    });
+  });
+
+  // Smooth scroll for anchor links
+  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function(e) {
+      const target = document.querySelector(this.getAttribute('href'));
+      if (target) {
+        e.preventDefault();
+        const offset = 90;
+        const top = target.getBoundingClientRect().top + window.pageYOffset - offset;
+        window.scrollTo({ top, behavior: 'smooth' });
+      }
+    });
+  });
+</script>
+  
+
+<!-- PRELOADER SCRIPT -->
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+    const preloader = document.getElementById('preloader');
+    if (preloader) {
+      preloader.classList.add('fade-out');
+      setTimeout(() => { preloader.style.display = 'none'; }, 600);
+    }
+  });
+</script>
+
+
+<!-- Floating WhatsApp Icon -->
+<a href="https://wa.me/8801711506612" target="_blank" class="floating-whatsapp" aria-label="Chat with us on WhatsApp">
+  <i class="fab fa-whatsapp"></i>
+</a>
+
+</body>
+</html>

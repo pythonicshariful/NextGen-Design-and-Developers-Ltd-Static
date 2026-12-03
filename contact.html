@@ -1,0 +1,764 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <script>document.documentElement.setAttribute('data-theme', 'dark');</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <title>Contact Us – NextGen Design & Developers Ltd</title>
+  <meta name="description" content="Get in touch with our team for property inquiries, partnerships, and general information.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://pythonicshariful.github.io/NextGen-Design-and-Developers-Ltd-Static/contact.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Contact Us – NextGen Design & Developers Ltd">
+  <meta property="og:description" content="Get in touch with our team for property inquiries, partnerships, and general information.">
+  <meta property="og:site_name" content="NextGen Design & Developers Ltd">
+  <link rel="icon" type="image/webp" href="assets/images/fav.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/css/all.min.css">
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+  <link rel="stylesheet" href="assets/css/nddl-main.css?v=2.1">
+  <style>
+    /* ── Page Hero ── */
+    .contact-hero {
+      position: relative;
+      min-height: 380px;
+      display: flex;
+      align-items: flex-end;
+      overflow: hidden;
+    }
+    .contact-hero-bg {
+      position: absolute;
+      inset: 0;
+      background: url('assets/images/contact-us-form-bg.webp') center center / cover no-repeat;
+      transform: scale(1.04);
+      transition: transform 8s ease;
+    }
+    .contact-hero-bg::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        160deg,
+        rgba(7,9,13,0.80) 0%,
+        rgba(7,9,13,0.55) 50%,
+        rgba(201,168,76,0.18) 100%
+      );
+    }
+    .contact-hero:hover .contact-hero-bg { transform: scale(1); }
+    .contact-hero-content {
+      position: relative;
+      z-index: 2;
+      padding: 80px 0 56px;
+    }
+    .contact-hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 16px;
+    }
+    .contact-hero-eyebrow::before {
+      content: '';
+      display: block;
+      width: 32px;
+      height: 2px;
+      background: var(--gold);
+    }
+    .contact-hero h1 {
+      font-size: clamp(2.6rem, 5vw, 4rem);
+      font-weight: 800;
+      color: var(--text);
+      line-height: 1.1;
+      margin: 0 0 20px;
+    }
+    .breadcrumb-nav {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+      color: rgba(241,237,228,0.55);
+    }
+    .breadcrumb-nav a {
+      color: rgba(241,237,228,0.55);
+      text-decoration: none;
+      transition: color .2s;
+    }
+    .breadcrumb-nav a:hover { color: var(--gold); }
+    .breadcrumb-nav .bc-sep {
+      color: var(--gold);
+      font-size: 9px;
+    }
+    .breadcrumb-nav .bc-current { color: var(--gold); }
+
+    /* ── Flash Messages ── */
+    .flash-area { padding: 0 0 8px; }
+
+    /* ── Contact Section ── */
+    .contact-section {
+      padding: 96px 0 80px;
+      background: var(--dark);
+    }
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 420px;
+      gap: 60px;
+      align-items: start;
+    }
+    @media (max-width: 991px) {
+      .contact-grid { grid-template-columns: 1fr; gap: 48px; }
+    }
+
+    /* ── Form Panel ── */
+    .form-panel {
+      background: rgba(255,255,255,0.03);
+      border: 1px solid rgba(201,168,76,0.12);
+      border-radius: 20px;
+      padding: 48px 44px;
+      backdrop-filter: blur(10px);
+    }
+    @media (max-width: 575px) { .form-panel { padding: 32px 24px; } }
+    .form-section-label {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .form-section-label::before {
+      content: '';
+      display: block;
+      width: 28px;
+      height: 2px;
+      background: var(--gold);
+    }
+    .form-panel h2 {
+      font-size: clamp(1.6rem, 3vw, 2.2rem);
+      font-weight: 800;
+      color: var(--text);
+      margin: 0 0 8px;
+      line-height: 1.2;
+    }
+    .form-panel .form-subtitle {
+      font-size: 14px;
+      color: rgba(241,237,228,0.5);
+      margin-bottom: 36px;
+      line-height: 1.6;
+    }
+    .nddl-form .form-row-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+    }
+    @media (max-width: 480px) { .nddl-form .form-row-grid { grid-template-columns: 1fr; } }
+    .nddl-form .field-group {
+      margin-bottom: 20px;
+    }
+    .nddl-form label {
+      display: block;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: rgba(241,237,228,0.65);
+      margin-bottom: 8px;
+    }
+    .nddl-form input,
+    .nddl-form select,
+    .nddl-form textarea {
+      width: 100%;
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(201,168,76,0.18);
+      border-radius: 10px;
+      padding: 14px 18px;
+      color: var(--text);
+      font-size: 14px;
+      font-family: inherit;
+      outline: none;
+      transition: border-color .25s, background .25s, box-shadow .25s;
+      appearance: none;
+      -webkit-appearance: none;
+    }
+    .nddl-form select {
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23c9a84c' stroke-width='1.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: right 16px center;
+      padding-right: 44px;
+      cursor: pointer;
+    }
+    .nddl-form select option {
+      background: #0d1117;
+      color: var(--text);
+    }
+    .nddl-form textarea {
+      resize: vertical;
+      min-height: 130px;
+    }
+    .nddl-form input:focus,
+    .nddl-form select:focus,
+    .nddl-form textarea:focus {
+      border-color: var(--gold);
+      background: rgba(201,168,76,0.06);
+      box-shadow: 0 0 0 3px rgba(201,168,76,0.10);
+    }
+    .nddl-form input::placeholder,
+    .nddl-form textarea::placeholder { color: rgba(241,237,228,0.25); }
+    .form-submit-row { margin-top: 8px; }
+    .btn-form-submit {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: linear-gradient(135deg, #c9a84c 0%, #e8c96d 50%, #c9a84c 100%);
+      color: #07090d;
+      font-weight: 800;
+      font-size: 13px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 16px 40px;
+      border-radius: 8px;
+      border: none;
+      cursor: pointer;
+      transition: transform .25s, box-shadow .25s, opacity .25s;
+      box-shadow: 0 4px 20px rgba(201,168,76,0.30);
+      width: 100%;
+      justify-content: center;
+    }
+    .btn-form-submit:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 28px rgba(201,168,76,0.45);
+      opacity: 0.93;
+    }
+    .btn-form-submit:active { transform: translateY(0); }
+
+    /* ── Info Cards ── */
+    .info-cards-col { display: flex; flex-direction: column; gap: 24px; }
+    .info-card {
+      background: rgba(255,255,255,0.03);
+      border: 1px solid rgba(201,168,76,0.12);
+      border-radius: 18px;
+      padding: 32px 30px;
+      display: flex;
+      gap: 22px;
+      align-items: flex-start;
+      transition: border-color .3s, background .3s, transform .3s;
+    }
+    .info-card:hover {
+      border-color: rgba(201,168,76,0.40);
+      background: rgba(201,168,76,0.05);
+      transform: translateY(-3px);
+    }
+    .info-card-icon {
+      width: 52px;
+      height: 52px;
+      min-width: 52px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, rgba(201,168,76,0.18), rgba(201,168,76,0.06));
+      border: 1px solid rgba(201,168,76,0.25);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--gold);
+      font-size: 20px;
+    }
+    .info-card-body {}
+    .info-card-title {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 6px;
+    }
+    .info-card-detail {
+      font-size: 14px;
+      color: rgba(241,237,228,0.55);
+      line-height: 1.65;
+    }
+    .info-card-detail a {
+      color: var(--gold);
+      text-decoration: none;
+      transition: opacity .2s;
+    }
+    .info-card-detail a:hover { opacity: 0.78; }
+    .info-card-sub {
+      font-size: 12px;
+      color: rgba(241,237,228,0.38);
+      margin-top: 4px;
+    }
+
+    /* Info col heading */
+    .info-col-heading {
+      margin-bottom: 32px;
+    }
+    .info-col-heading .form-section-label {
+      margin-bottom: 10px;
+    }
+    .info-col-heading h2 {
+      font-size: clamp(1.5rem, 2.5vw, 2rem);
+      font-weight: 800;
+      color: var(--text);
+      margin: 0 0 8px;
+    }
+    .info-col-heading p {
+      font-size: 14px;
+      color: rgba(241,237,228,0.48);
+      line-height: 1.65;
+      margin: 0;
+    }
+
+    /* ── Map Section ── */
+    .map-section {
+      position: relative;
+      background: var(--dark);
+      padding-bottom: 0;
+    }
+    .map-section-header {
+      text-align: center;
+      padding: 0 0 48px;
+    }
+    .map-section-header .section-eyebrow {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+    }
+    .map-section-header .section-eyebrow::before,
+    .map-section-header .section-eyebrow::after {
+      content: '';
+      display: block;
+      width: 36px;
+      height: 2px;
+      background: var(--gold);
+    }
+    .map-section-header h2 {
+      font-size: clamp(1.7rem, 3vw, 2.4rem);
+      font-weight: 800;
+      color: var(--text);
+      margin: 0;
+    }
+    .map-wrap {
+      width: 100%;
+      height: 450px;
+      position: relative;
+      overflow: hidden;
+      border-top: 1px solid rgba(201,168,76,0.15);
+    }
+    .map-wrap iframe {
+      filter: invert(90%) hue-rotate(180deg) saturate(0.75) brightness(0.85);
+      width: 100%;
+      height: 100%;
+      border: 0;
+      display: block;
+    }
+    .map-overlay-badge {
+      position: absolute;
+      bottom: 28px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: rgba(7,9,13,0.90);
+      border: 1px solid rgba(201,168,76,0.30);
+      border-radius: 50px;
+      padding: 12px 28px;
+      color: var(--text);
+      font-size: 13px;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      backdrop-filter: blur(12px);
+      white-space: nowrap;
+      pointer-events: none;
+      z-index: 5;
+    }
+    .map-overlay-badge i { color: var(--gold); }
+  </style>
+
+  <!-- Dynamic Canonical and OG -->
+  <link rel="canonical" href="https://pythonicshariful.github.io/NextGen-Design-and-Developers-Ltd-Static/contact.html">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://pythonicshariful.github.io/NextGen-Design-and-Developers-Ltd-Static/contact.html">
+  <meta property="og:title" content="Contact Us – NextGen Design & Developers Ltd">
+  <meta property="og:description" content="Get in touch with our team for property inquiries, partnerships, and general information.">
+  <meta property="og:image" content="https://pythonicshariful.github.io/NextGen-Design-and-Developers-Ltd-Staticassets/images/transparent-logo.webp">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Structured Data JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "RealEstateAgent",
+    "name": "NextGen Design & Developers Ltd.",
+    "image": "https://pythonicshariful.github.io/NextGen-Design-and-Developers-Ltd-Staticassets/images/transparent-logo.webp",
+    "url": "https://pythonicshariful.github.io/NextGen-Design-and-Developers-Ltd-Static",
+    "telephone": "+8801617929270, +8801711506612",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Khan Apartments, House-13, Road-15, Dhanmondi, Dhaka-1209, Bangladesh",
+      "addressCountry": "BD"
+    }
+  }
+  </script>
+
+</head>
+<body>
+
+<!-- PRELOADER -->
+<div class="nddl-preloader" id="preloader">
+  <img src="assets/images/transparent-logo.webp" alt="NDDL Logo" class="loader-logo">
+  <div class="loader-spinner"></div>
+</div>
+
+
+
+<!-- NDDL Navigation -->
+<nav class="nddl-nav" id="mainNav">
+  <div class="container">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo" aria-label="NDDL Home">
+        <img loading="lazy" decoding="async" src="assets/images/transparent-logo.webp" alt="NDDL Logo" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+        <span class="nav-logo-text" style="display:none;">N<span>DDL</span></span>
+      </a>
+      <div class="nav-links" role="navigation" aria-label="Main navigation">
+        <a href="index.html" >Home</a>
+        <a href="about.html" >About</a>
+        <a href="management.html" >Management</a>
+        <a href="properties.html" >Properties</a>
+        <a href="landowner.html" >Landowner</a>
+        <a href="referral-program.html" >Referral</a>
+      </div>
+      <div class="nav-cta d-flex gap-16" style="display:flex!important;gap:12px;align-items:center;">
+        <a href="contact.html" class="btn-nddl btn-primary" style="padding:10px 22px;font-size:11px;">Get in Touch</a>
+        <button class="nav-hamburger" id="navHamburger" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- Mobile Navigation Drawer -->
+<div class="mobile-nav" id="mobileNav" role="dialog" aria-modal="true" aria-label="Mobile navigation">
+  <button class="mobile-nav-close" id="mobileNavClose" aria-label="Close menu"><i class="fa-solid fa-xmark"></i></button>
+  <a href="index.html" >Home</a>
+  <a href="about.html" >About Us</a>
+  <a href="management.html" >Management</a>
+  <a href="properties.html" >Properties</a>
+  <a href="landowner.html" >Landowner</a>
+  <a href="referral-program.html" >Referral</a>
+  <a href="contact.html" style="color:var(--gold)">Contact</a>
+</div>
+
+<!-- ═══════════════ PAGE HERO ═══════════════ -->
+<section class="contact-hero">
+  <div class="contact-hero-bg"></div>
+  <div class="container">
+    <div class="contact-hero-content">
+      <div class="contact-hero-eyebrow" data-aos="fade-right">Reach Out to Us</div>
+      <h1 data-aos="fade-up" data-aos-delay="80">Contact Us</h1>
+      <nav class="breadcrumb-nav" aria-label="Breadcrumb" data-aos="fade-up" data-aos-delay="160">
+        <a href="index.html"><i class="fa-solid fa-house" style="font-size:11px;margin-right:4px;"></i>Home</a>
+        <i class="fa-solid fa-chevron-right bc-sep"></i>
+        <span class="bc-current">Contact Us</span>
+      </nav>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ FLASH MESSAGES ═══════════════ -->
+<div class="flash-area container">
+  
+    
+  
+</div>
+
+<!-- ═══════════════ CONTACT SECTION ═══════════════ -->
+<section class="contact-section">
+  <div class="container">
+    <div class="contact-grid">
+
+      <!-- LEFT: Contact Form -->
+      <div class="form-panel" data-aos="fade-right">
+        <div class="form-section-label">Send a Message</div>
+        <h2>Let's Start a Conversation</h2>
+        <p class="form-subtitle">Have a question about a property, partnership, or our services? Fill in the form below and our team will get back to you shortly.</p>
+
+        <form class="nddl-form" action="mailto:info@nddlbd.com" method="post" enctype="text/plain" novalidate>
+          <!-- First & Last Name -->
+          <div class="field-group form-row-grid">
+            <div>
+              <label for="first_name">First Name</label>
+              <input type="text" id="first_name" name="first_name" placeholder="e.g. Rafi" required autocomplete="given-name">
+            </div>
+            <div>
+              <label for="last_name">Last Name</label>
+              <input type="text" id="last_name" name="last_name" placeholder="e.g. Hossain" required autocomplete="family-name">
+            </div>
+          </div>
+
+          <!-- Email -->
+          <div class="field-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="your@email.com" required autocomplete="email">
+          </div>
+
+          <!-- Phone -->
+          <div class="field-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" placeholder="+880 1XXX-XXXXXX" autocomplete="tel">
+          </div>
+
+          <!-- Subject -->
+          <div class="field-group">
+            <label for="subject">Subject</label>
+            <select id="subject" name="subject" required>
+              <option value="" disabled selected>Select a subject…</option>
+              <option value="Property Inquiry">Property Inquiry</option>
+              <option value="Landowner Partnership">Landowner Partnership</option>
+              <option value="NRB Services">NRB Services</option>
+              <option value="General Inquiry">General Inquiry</option>
+              <option value="Career">Career</option>
+            </select>
+          </div>
+
+          <!-- Message -->
+          <div class="field-group">
+            <label for="message">Your Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell us how we can help you…" required></textarea>
+          </div>
+
+          <!-- Submit -->
+          <div class="form-submit-row">
+            <button type="submit" class="btn-form-submit">
+              <i class="fa-solid fa-paper-plane"></i>
+              Send Message
+            </button>
+          </div>
+        </form>
+      </div>
+
+      <!-- RIGHT: Info Cards -->
+      <div data-aos="fade-left" data-aos-delay="100">
+        <div class="info-col-heading">
+          <div class="form-section-label">Contact Information</div>
+          <h2>We're Here to Help</h2>
+          <p>Our dedicated team is always ready to assist you. Reach out through any of the channels below and we will respond promptly.</p>
+        </div>
+
+        <div class="info-cards-col">
+          <!-- Visit Our Office -->
+          <div class="info-card" data-aos="fade-up" data-aos-delay="120">
+            <div class="info-card-icon">
+              <i class="fa-solid fa-location-dot"></i>
+            </div>
+            <div class="info-card-body">
+              <div class="info-card-title">Visit Our Office</div>
+              <div class="info-card-detail">Khan Apartments, House-13, Road-15, Dhanmondi, Dhaka-1209, Bangladesh</div>
+              <div class="info-card-sub">Mon – Sat, 9:00 AM – 6:00 PM</div>
+            </div>
+          </div>
+
+          <!-- Call Us -->
+          <div class="info-card" data-aos="fade-up" data-aos-delay="200">
+            <div class="info-card-icon">
+              <i class="fa-solid fa-phone"></i>
+            </div>
+            <div class="info-card-body">
+              <div class="info-card-title">Call Us</div>
+              <div class="info-card-detail">
+                <a href="tel:+8801617929270, +8801711506612">+8801617929270, +8801711506612</a>
+              </div>
+              <div class="info-card-sub">Available 9:00 AM – 6:00 PM, Saturday closed</div>
+            </div>
+          </div>
+
+          <!-- Email Us -->
+          <div class="info-card" data-aos="fade-up" data-aos-delay="280">
+            <div class="info-card-icon">
+              <i class="fa-solid fa-envelope"></i>
+            </div>
+            <div class="info-card-body">
+              <div class="info-card-title">Email Us</div>
+              <div class="info-card-detail">
+                <a href="mailto:info@nddlbd.com">info@nddlbd.com</a>
+              </div>
+              <div class="info-card-sub">We typically respond within 24 hours</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ MAP SECTION ═══════════════ -->
+<section class="map-section">
+  <div class="container">
+    <div class="map-section-header" data-aos="fade-up">
+      <div class="section-eyebrow">Find Us</div>
+      <h2>Our Location</h2>
+    </div>
+  </div>
+  <div class="map-wrap" data-aos="fade-up" data-aos-delay="80">
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3651.2!2d90.4125!3d23.7465!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755b89ab06a83c5!2sDhaka!5e0!3m2!1sen!2sbd!4v1"
+      width="100%"
+      height="100%"
+      style="border:0;"
+      allowfullscreen=""
+      loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade"
+      title="NDDL Office Location - Dhaka, Bangladesh">
+    </iframe>
+    <div class="map-overlay-badge">
+      <i class="fa-solid fa-building"></i>
+      NextGen Design &amp; Developers Ltd &mdash; Dhaka, Bangladesh
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ FOOTER ═══════════════ -->
+<footer class="nddl-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand-name">Next<span>Gen</span> NDDL</div>
+        <p class="footer-desc">Building exceptional homes and commercial spaces across Bangladesh with innovation, integrity, and a legacy of excellence.</p>
+        <div class="social-links">
+          <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" class="social-link" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title">Quick Links</div>
+        <div class="footer-links">
+          <a href="index.html"><i class="fa-solid fa-chevron-right" style="font-size:10px;color:var(--gold);"></i> Home</a>
+          <a href="about.html"><i class="fa-solid fa-chevron-right" style="font-size:10px;color:var(--gold);"></i> About Us</a>
+          <a href="properties.html"><i class="fa-solid fa-chevron-right" style="font-size:10px;color:var(--gold);"></i> Properties</a>
+          <a href="landowner.html"><i class="fa-solid fa-chevron-right" style="font-size:10px;color:var(--gold);"></i> Landowner</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title">Services</div>
+        <div class="footer-links">
+          <a href="referral-program.html"><i class="fa-solid fa-chevron-right" style="font-size:10px;color:var(--gold);"></i> Referral Program</a>
+          <a href="contact.html"><i class="fa-solid fa-chevron-right" style="font-size:10px;color:var(--gold);"></i> Contact Us</a>
+          <a href="#"><i class="fa-solid fa-chevron-right" style="font-size:10px;color:var(--gold);"></i> Privacy Policy</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title">Get in Touch</div>
+        <div class="footer-contact-item">
+          <i class="fa-solid fa-location-dot footer-contact-icon"></i>
+          <span>Khan Apartments, House-13, Road-15, Dhanmondi, Dhaka-1209, Bangladesh</span>
+        </div>
+        <div class="footer-contact-item">
+          <i class="fa-solid fa-phone footer-contact-icon"></i>
+          <span><a href="tel:+8801617929270, +8801711506612">+8801617929270, +8801711506612</a></span>
+        </div>
+        <div class="footer-contact-item">
+          <i class="fa-solid fa-envelope footer-contact-icon"></i>
+          <span><a href="mailto:info@nddlbd.com">info@nddlbd.com</a></span>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copy">© 2026 NextGen Design &amp; Developers Ltd. All rights reserved.</p>
+      <div class="footer-legal">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ═══════════════ SCRIPTS ═══════════════ -->
+<script src="assets/js/jquery.min.js"></script>
+<script src="assets/js/bootstrap.bundle.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  // Initialize AOS
+  AOS.init({ duration: 700, once: true, easing: 'ease-out-cubic', offset: 60 });
+
+  // Navbar scroll effect
+  const nav = document.getElementById('mainNav');
+  window.addEventListener('scroll', () => {
+    nav.classList.toggle('nav-scrolled', window.scrollY > 50);
+  });
+
+  // Mobile nav
+  const hamburger = document.getElementById('navHamburger');
+  const mobileNav = document.getElementById('mobileNav');
+  const mobileClose = document.getElementById('mobileNavClose');
+  if (hamburger && mobileNav) {
+    hamburger.addEventListener('click', () => {
+      mobileNav.classList.add('open');
+      hamburger.classList.add('open');
+      hamburger.setAttribute('aria-expanded', 'true');
+      document.body.style.overflow = 'hidden';
+    });
+    const closeMobile = () => {
+      mobileNav.classList.remove('open');
+      hamburger.classList.remove('open');
+      hamburger.setAttribute('aria-expanded', 'false');
+      document.body.style.overflow = '';
+    };
+    if (mobileClose) mobileClose.addEventListener('click', closeMobile);
+    mobileNav.querySelectorAll('a').forEach(a => a.addEventListener('click', closeMobile));
+  }
+
+  // Hero background parallax on scroll
+  const heroBg = document.querySelector('.contact-hero-bg');
+  if (heroBg) {
+    window.addEventListener('scroll', () => {
+      const scrolled = window.scrollY;
+      heroBg.style.transform = `scale(1.04) translateY(${scrolled * 0.18}px)`;
+    }, { passive: true });
+  }
+
+  // Select placeholder color fix
+  const subjectSelect = document.getElementById('subject');
+  if (subjectSelect) {
+    subjectSelect.addEventListener('change', function () {
+      this.style.color = this.value ? 'var(--text)' : 'rgba(241,237,228,0.25)';
+    });
+    subjectSelect.style.color = subjectSelect.value ? 'var(--text)' : 'rgba(241,237,228,0.25)';
+  }
+</script>
+
+  
+
+<!-- PRELOADER SCRIPT -->
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+    const preloader = document.getElementById('preloader');
+    if (preloader) {
+      preloader.classList.add('fade-out');
+      setTimeout(() => { preloader.style.display = 'none'; }, 600);
+    }
+  });
+</script>
+
+
+<!-- Floating WhatsApp Icon -->
+<a href="https://wa.me/8801711506612" target="_blank" class="floating-whatsapp" aria-label="Chat with us on WhatsApp">
+  <i class="fab fa-whatsapp"></i>
+</a>
+
+</body>
+</html>

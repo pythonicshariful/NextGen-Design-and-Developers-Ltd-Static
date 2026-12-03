@@ -1,0 +1,936 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <script>document.documentElement.setAttribute('data-theme', 'dark');</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <title>About Us – NextGen Design & Developers Ltd</title>
+  <meta name="description" content="Learn about our journey, mission, values and the team behind NextGen Design & Developers Ltd.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://pythonicshariful.github.io/NextGen-Design-and-Developers-Ltd-Static/about.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="About Us – NextGen Design & Developers Ltd">
+  <meta property="og:description" content="Learn about our journey, mission, values and the team behind NextGen Design & Developers Ltd.">
+  <meta property="og:site_name" content="NextGen Design & Developers Ltd">
+  <link rel="icon" type="image/webp" href="assets/images/fav.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/css/all.min.css">
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+  <link rel="stylesheet" href="assets/css/nddl-main.css?v=2.1">
+  <style>
+    /* ── Page Hero ─────────────────────────────────────── */
+    .page-hero {
+      position: relative;
+      min-height: 420px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      overflow: hidden;
+      background: #07090d;
+    }
+    .page-hero-bg {
+      position: absolute;
+      inset: 0;
+      background-image: url('assets/images/banner-about.webp');
+      background-size: cover;
+      background-position: center;
+      transform: scale(1.05);
+      transition: transform 8s ease;
+    }
+    .page-hero:hover .page-hero-bg { transform: scale(1); }
+    .page-hero-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, rgba(7,9,13,0.98) 0%, rgba(7,9,13,0.88) 52%, rgba(7,9,13,0.62) 100%);
+      backdrop-filter: blur(4px);
+    }
+    .page-hero-content {
+      position: relative;
+      z-index: 2;
+      padding: 120px 20px 60px;
+      max-width: 860px;
+      margin: 0 auto;
+    }
+    .page-hero-content h1 {
+      font-size: clamp(2.4rem, 6vw, 3.8rem);
+      font-weight: 800;
+      color: #f7f4ed !important;
+      letter-spacing: -0.02em;
+      margin-bottom: 16px;
+      text-shadow: 0 8px 40px rgba(0,0,0,0.65);
+    }
+    .page-hero-content h1 span { color: #e2c47a !important; }
+    .breadcrumb-nddl {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    .breadcrumb-nddl li { font-size: 13px; color: rgba(241,237,228,0.82) !important; }
+    .breadcrumb-nddl li a { color: rgba(241,237,228,0.85) !important; text-decoration: none; transition: color 0.2s; }
+    .breadcrumb-nddl li a:hover { color: #e2c47a !important; }
+    .breadcrumb-nddl li.active { color: #e2c47a !important; font-weight: 600; }
+    .breadcrumb-nddl .sep { color: rgba(201,168,76,0.75) !important; font-size: 10px; }
+
+    /* ── Section Common ────────────────────────────────── */
+    .section-pad { padding: 96px 0; }
+    .section-pad-sm { padding: 72px 0; }
+    .section-label {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: #e2c47a !important;
+      margin-bottom: 14px;
+      position: relative;
+      padding-left: 28px;
+    }
+    .section-label::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 18px;
+      height: 2px;
+      background: #c9a84c;
+    }
+    .story-section .section-title,
+    .mv-section .section-title,
+    .values-section .section-title,
+    .timeline-section .section-title,
+    .gallery-section .section-title {
+      color: #f7f4ed !important;
+    }
+    .section-title {
+      font-size: clamp(1.85rem, 4vw, 2.8rem);
+      font-weight: 800;
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+      margin-bottom: 0;
+      text-shadow: 0 2px 20px rgba(0,0,0,0.25);
+    }
+    .section-title em { color: #e2c47a !important; font-style: normal; }
+    .divider-line {
+      width: 56px;
+      height: 3px;
+      background: linear-gradient(90deg, #e2c47a, transparent);
+      border-radius: 2px;
+      margin: 28px 0;
+    }
+    .text-muted-nddl { color: rgba(241,237,228,0.88) !important; line-height: 1.8; font-size: 15px; }
+
+    /* ── Our Story ─────────────────────────────────────── */
+    .story-section { background: #07090d; }
+    .img-accent-wrap {
+      position: relative;
+      display: inline-block;
+    }
+    .img-accent-wrap img {
+      width: 100%;
+      border-radius: 16px;
+      display: block;
+      object-fit: cover;
+      max-height: 520px;
+    }
+    .img-accent-wrap::before {
+      content: '';
+      position: absolute;
+      top: -14px;
+      left: -14px;
+      width: 60%;
+      height: 60%;
+      border: 2px solid rgba(201,168,76,0.35);
+      border-radius: 12px;
+      z-index: 0;
+      pointer-events: none;
+    }
+    .img-accent-wrap::after {
+      content: '';
+      position: absolute;
+      bottom: -14px;
+      right: -14px;
+      width: 60%;
+      height: 60%;
+      border: 2px solid rgba(201,168,76,0.2);
+      border-radius: 12px;
+      z-index: 0;
+      pointer-events: none;
+    }
+    .img-badge {
+      position: absolute;
+      bottom: 24px;
+      left: -20px;
+      background: linear-gradient(135deg, #c9a84c, #a8873c);
+      color: #07090d;
+      font-weight: 800;
+      font-size: 14px;
+      padding: 14px 22px;
+      border-radius: 10px;
+      box-shadow: 0 8px 32px rgba(201,168,76,0.35);
+      z-index: 2;
+      letter-spacing: 0.02em;
+      white-space: nowrap;
+    }
+    .story-image-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+      width: 100%;
+    }
+    .story-image-grid .gallery-item {
+      border-radius: 18px;
+      overflow: hidden;
+      position: relative;
+      min-height: 220px;
+      background: #0b0f15;
+      min-width: 0;
+    }
+    .story-image-grid .gallery-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.45s ease;
+    }
+    .story-image-grid .gallery-item:hover img { transform: scale(1.06); }
+    .story-image-grid .gallery-item::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(7,9,13,0.04) 0%, rgba(7,9,13,0.72) 100%);
+      transition: background 0.3s ease;
+    }
+    .story-image-grid .gallery-item:hover::after {
+      background: linear-gradient(180deg, rgba(7,9,13,0.08) 0%, rgba(7,9,13,0.78) 100%);
+    }
+    .story-image-grid .gallery-item-label {
+      position: absolute;
+      left: 20px;
+      bottom: 20px;
+      z-index: 2;
+      color: #f7f4ed !important;
+      font-weight: 700;
+      font-size: 0.95rem;
+      letter-spacing: 0.02em;
+      text-shadow: 0 12px 24px rgba(0,0,0,0.45);
+    }
+
+    /* ── Mission & Vision ──────────────────────────────── */
+    .mv-section {
+      background: linear-gradient(180deg, #0c0f14 0%, #07090d 100%);
+    }
+    .mv-header { text-align: center; margin-bottom: 56px; }
+    .mv-card {
+      position: relative;
+      border-radius: 18px;
+      overflow: hidden;
+      min-height: 380px;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+    }
+    .mv-card-bg {
+      position: absolute;
+      inset: 0;
+      background-size: cover;
+      background-position: center;
+      transition: transform 0.6s ease;
+    }
+    .mv-card:hover .mv-card-bg { transform: scale(1.06); }
+    .mv-card-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(7,9,13,0.2) 0%, rgba(7,9,13,0.92) 75%);
+    }
+    .mv-card-body {
+      position: relative;
+      z-index: 2;
+      padding: 36px 32px;
+    }
+    .mv-icon {
+      width: 54px;
+      height: 54px;
+      background: rgba(201,168,76,0.15);
+      border: 1px solid rgba(201,168,76,0.4);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 22px;
+      color: #c9a84c !important;
+      margin-bottom: 16px;
+    }
+    .mv-card-title {
+      font-size: 1.5rem;
+      font-weight: 800;
+      color: #f1ede4 !important;
+      margin-bottom: 10px;
+    }
+    .mv-card-text { font-size: 14px; color: rgba(241,237,228,0.9) !important; line-height: 1.75; }
+
+    /* ── Core Values ───────────────────────────────────── */
+    .values-section { background: #07090d; }
+    .values-header { text-align: center; margin-bottom: 56px; }
+    .value-card {
+      background: rgba(255,255,255,0.03);
+      border: 1px solid rgba(201,168,76,0.12);
+      border-radius: 16px;
+      padding: 36px 28px;
+      text-align: center;
+      transition: all 0.35s ease;
+      height: 100%;
+    }
+    .value-card:hover {
+      background: rgba(201,168,76,0.07);
+      border-color: rgba(201,168,76,0.4);
+      transform: translateY(-6px);
+      box-shadow: 0 20px 48px rgba(201,168,76,0.12);
+    }
+    .value-icon {
+      width: 64px;
+      height: 64px;
+      border-radius: 16px;
+      background: linear-gradient(135deg, rgba(201,168,76,0.15), rgba(201,168,76,0.05));
+      border: 1px solid rgba(201,168,76,0.3);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 26px;
+      color: #c9a84c !important;
+      margin: 0 auto 20px;
+      transition: all 0.35s ease;
+    }
+    .value-card:hover .value-icon {
+      background: linear-gradient(135deg, #c9a84c, #a8873c);
+      color: #07090d !important;
+      border-color: #c9a84c;
+    }
+    .value-title {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: #f7f4ed !important;
+      margin-bottom: 10px;
+    }
+    .value-text { font-size: 13.5px; color: rgba(241,237,228,0.88) !important; line-height: 1.7; }
+
+    /* ── Timeline ──────────────────────────────────────── */
+    .timeline-section {
+      background: linear-gradient(180deg, #0c0f14 0%, #07090d 100%);
+    }
+    .timeline-header { text-align: center; margin-bottom: 64px; }
+    .timeline {
+      position: relative;
+      padding-left: 40px;
+      border-left: 2px solid rgba(201,168,76,0.3);
+      max-width: 720px;
+      margin: 0 auto;
+    }
+    .tl-item {
+      margin-bottom: 40px;
+      position: relative;
+    }
+    .tl-item:last-child { margin-bottom: 0; }
+    .tl-dot {
+      position: absolute;
+      left: -49px;
+      top: 4px;
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background: #c9a84c;
+      box-shadow: 0 0 0 4px rgba(201,168,76,0.2);
+    }
+    .tl-year {
+      color: #c9a84c !important;
+      font-weight: 700;
+      font-size: 12px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+    .tl-title {
+      font-size: 1rem;
+      font-weight: 700;
+      color: #f1ede4 !important;
+      margin-bottom: 4px;
+    }
+    .tl-text {
+      font-size: 14px;
+      color: rgba(241,237,228,0.88) !important;
+      margin-top: 4px;
+      line-height: 1.7;
+    }
+
+    /* ── Gallery ───────────────────────────────────────── */
+    .gallery-section { background: #07090d; }
+    .gallery-header { text-align: center; margin-bottom: 48px; }
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+    @media (max-width: 768px) {
+      .gallery-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 480px) {
+      .gallery-grid { grid-template-columns: 1fr; }
+    }
+    .gallery-item {
+      border-radius: 14px;
+      overflow: hidden;
+      aspect-ratio: 4/3;
+      position: relative;
+    }
+    .gallery-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.55s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    }
+    .gallery-item:hover img { transform: scale(1.08); }
+    .gallery-item-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, transparent 50%, rgba(7,9,13,0.7) 100%);
+      opacity: 0;
+      transition: opacity 0.35s ease;
+    }
+    .gallery-item:hover .gallery-item-overlay { opacity: 1; }
+
+    /* ── CTA ───────────────────────────────────────────── */
+    .cta-about {
+      position: relative;
+      background: linear-gradient(135deg, #0c0f14 0%, #111520 100%);
+      padding: 88px 20px;
+      text-align: center;
+      overflow: hidden;
+    }
+    .cta-about::before {
+      content: '';
+      position: absolute;
+      top: -80px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 600px;
+      height: 600px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(201,168,76,0.08) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    .cta-about-inner { position: relative; z-index: 2; }
+    .cta-title {
+      font-size: clamp(1.8rem, 4.5vw, 2.8rem);
+      font-weight: 800;
+      color: #f1ede4 !important;
+      letter-spacing: -0.02em;
+      margin-bottom: 14px;
+    }
+    .cta-title span { color: #c9a84c !important; }
+    .cta-subtitle { font-size: 15px; color: rgba(241,237,228,0.88) !important; margin-bottom: 40px; max-width: 540px; margin-left: auto; margin-right: auto; }
+    .btn-nddl {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 14px 32px;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      text-decoration: none;
+      transition: all 0.3s ease;
+      cursor: pointer;
+      border: none;
+    }
+    .btn-nddl.btn-primary {
+      background: linear-gradient(135deg, #c9a84c, #a8873c);
+      color: #07090d;
+      box-shadow: 0 6px 24px rgba(201,168,76,0.3);
+    }
+    .btn-nddl.btn-primary:hover {
+      background: linear-gradient(135deg, #d4b562, #c9a84c);
+      transform: translateY(-2px);
+      box-shadow: 0 10px 32px rgba(201,168,76,0.4);
+      color: #07090d;
+    }
+    .btn-nddl.btn-outline {
+      background: transparent;
+      color: #c9a84c;
+      border: 1.5px solid rgba(201,168,76,0.6);
+    }
+    .btn-nddl.btn-outline:hover {
+      background: rgba(201,168,76,0.1);
+      border-color: #c9a84c;
+      transform: translateY(-2px);
+      color: #c9a84c;
+    }
+
+    /* ── Responsive tweaks ─────────────────────────────── */
+    @media (max-width: 768px) {
+      .section-pad { padding: 64px 0; }
+      .img-badge { left: 10px; }
+      .stat-row { gap: 24px; }
+      .timeline { padding-left: 28px; }
+      .tl-dot { left: -37px; }
+    }
+  </style>
+
+  <!-- Dynamic Canonical and OG -->
+  <link rel="canonical" href="https://pythonicshariful.github.io/NextGen-Design-and-Developers-Ltd-Static/about.html">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://pythonicshariful.github.io/NextGen-Design-and-Developers-Ltd-Static/about.html">
+  <meta property="og:title" content="About Us – NextGen Design & Developers Ltd">
+  <meta property="og:description" content="Learn about our journey, mission, values and the team behind NextGen Design & Developers Ltd.">
+  <meta property="og:image" content="https://pythonicshariful.github.io/NextGen-Design-and-Developers-Ltd-Staticassets/images/transparent-logo.webp">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Structured Data JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "RealEstateAgent",
+    "name": "NextGen Design & Developers Ltd.",
+    "image": "https://pythonicshariful.github.io/NextGen-Design-and-Developers-Ltd-Staticassets/images/transparent-logo.webp",
+    "url": "https://pythonicshariful.github.io/NextGen-Design-and-Developers-Ltd-Static",
+    "telephone": "+8801617929270, +8801711506612",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Khan Apartments, House-13, Road-15, Dhanmondi, Dhaka-1209, Bangladesh",
+      "addressCountry": "BD"
+    }
+  }
+  </script>
+
+</head>
+<body>
+
+<!-- PRELOADER -->
+<div class="nddl-preloader" id="preloader">
+  <img src="assets/images/transparent-logo.webp" alt="NDDL Logo" class="loader-logo">
+  <div class="loader-spinner"></div>
+</div>
+
+
+
+<!-- ═══════════════════════════════════════════════════════ NAVBAR -->
+<nav class="nddl-nav" id="mainNav">
+  <div class="container">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo" aria-label="NDDL Home">
+        <img loading="lazy" decoding="async" src="assets/images/transparent-logo.webp" alt="NDDL Logo" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+        <span class="nav-logo-text" style="display:none;">N<span>DDL</span></span>
+      </a>
+      <div class="nav-links" role="navigation" aria-label="Main navigation">
+        <a href="index.html" >Home</a>
+        <a href="about.html" class="active">About</a>
+        <a href="management.html" >Management</a>
+        <a href="properties.html" >Properties</a>
+        <a href="landowner.html" >Landowner</a>
+        <a href="referral-program.html" >Referral</a>
+      </div>
+      <div class="nav-cta d-flex gap-16" style="display:flex!important;gap:12px;align-items:center;">
+        <a href="contact.html" class="btn-nddl btn-primary" style="padding:10px 22px;font-size:11px;">Get in Touch</a>
+        <button class="nav-hamburger" id="navHamburger" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- Mobile Navigation Drawer -->
+<div class="mobile-nav" id="mobileNav" role="dialog" aria-modal="true" aria-label="Mobile navigation">
+  <button class="mobile-nav-close" id="mobileNavClose" aria-label="Close menu"><i class="fa-solid fa-xmark"></i></button>
+  <a href="index.html" >Home</a>
+  <a href="about.html" style="color:var(--gold)">About Us</a>
+  <a href="management.html" >Management</a>
+  <a href="properties.html" >Properties</a>
+  <a href="landowner.html" >Landowner</a>
+  <a href="referral-program.html" >Referral</a>
+  <a href="contact.html" >Contact</a>
+</div>
+
+<!-- ═══════════════════════════════════════════════════════ PAGE HERO -->
+<section class="page-hero" aria-label="About Us Hero">
+  <div class="page-hero-bg" role="img" aria-label="About NDDL background"></div>
+  <div class="page-hero-overlay"></div>
+  <div class="page-hero-content">
+    <h1 data-aos="fade-up" data-aos-duration="800">About <span>NDDL</span></h1>
+    <nav aria-label="Breadcrumb" data-aos="fade-up" data-aos-delay="120">
+      <ol class="breadcrumb-nddl">
+        <li><a href="index.html">Home</a></li>
+        <li class="sep"><i class="fa-solid fa-chevron-right" style="font-size:9px;"></i></li>
+        <li class="active">About Us</li>
+      </ol>
+    </nav>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════ OUR STORY -->
+<section class="story-section section-pad">
+  <div class="container">
+    <div class="row align-items-center g-5">
+
+      <!-- Left: Project Images -->
+      <div class="col-lg-5" data-aos="fade-right" data-aos-duration="800">
+        <div class="story-image-grid">
+          <div class="gallery-item" data-aos="fade-up" data-aos-delay="60">
+            <img src="assets/images/projects/nexus-tower.webp" alt="Nexus Tower project image" loading="lazy">
+            <div class="gallery-item-label">Nexus Tower</div>
+          </div>
+          <div class="gallery-item" data-aos="fade-up" data-aos-delay="120">
+            <img src="assets/images/projects/nddl-peace-tower.webp" alt="Peace Tower project image" loading="lazy">
+            <div class="gallery-item-label">Peace Tower</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: Content -->
+      <div class="col-lg-7" data-aos="fade-left" data-aos-duration="800" data-aos-delay="100">
+        <span class="section-label">Our Story</span>
+        <h2 class="section-title mt-2 mb-4">A Legacy of <em>Excellence</em><br>in Real Estate</h2>
+
+        <p class="text-muted-nddl">
+          NextGen Design &amp; Developers Ltd (NDDL) was established in Dhaka with a singular vision: to redefine the standards of residential and commercial real estate across Bangladesh. Since our inception, we have dedicated ourselves to crafting living spaces that seamlessly blend architectural elegance with practical functionality — delivering not just properties, but lifestyles. Our projects stand as testaments to meticulous craftsmanship, strategic location choices, and an unwavering commitment to our clients' long-term satisfaction.
+        </p>
+        <p class="text-muted-nddl mt-3">
+          Over more than a decade, NDDL has grown from a passionate startup into one of Bangladesh's most respected real estate developers. We have completed projects in Dhaka's most prestigious neighborhoods — Gulshan, Banani, Dhanmondi, and Bashundhara — as well as in Chattogram and Sylhet. Our portfolio encompasses luxury apartments, commercial complexes, mixed-use developments, and NRB investment properties. Every building we construct carries the promise of quality materials, on-time delivery, and transparent dealings from foundation to handover.
+        </p>
+
+        <div class="mt-4">
+          <a href="contact.html" class="btn-nddl btn-primary">
+            Contact Us <i class="fa-solid fa-arrow-right" style="font-size:12px;"></i>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════ MISSION & VISION -->
+<section class="mv-section section-pad">
+  <div class="container">
+    <div class="mv-header" data-aos="fade-up">
+      <span class="section-label">What Drives Us</span>
+      <h2 class="section-title mt-2">Our Mission &amp; <em>Vision</em></h2>
+    </div>
+
+    <div class="row g-4">
+
+      <!-- Mission Card -->
+      <div class="col-md-6" data-aos="fade-up" data-aos-delay="80">
+        <div class="mv-card">
+          <div class="mv-card-bg" style="background-image: url('assets/images/mission-ai.png');"></div>
+          <div class="mv-card-overlay"></div>
+          <div class="mv-card-body">
+            <div class="mv-icon">
+              <i class="fa-solid fa-bullseye"></i>
+            </div>
+            <div class="mv-card-title">Our Mission</div>
+            <p class="mv-card-text">
+              To deliver premium, affordable, and innovative real estate solutions that genuinely enrich the lives of our clients. We are committed to building with integrity — selecting only the finest materials, engaging skilled architects and engineers, and maintaining complete transparency at every stage of development. Our mission is to make the dream of owning a quality home a reality for every Bangladeshi family.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Vision Card -->
+      <div class="col-md-6" data-aos="fade-up" data-aos-delay="160">
+        <div class="mv-card">
+          <div class="mv-card-bg" style="background-image: url('assets/images/vision-ai.png');"></div>
+          <div class="mv-card-overlay"></div>
+          <div class="mv-card-body">
+            <div class="mv-icon">
+              <i class="fa-solid fa-eye"></i>
+            </div>
+            <div class="mv-card-title">Our Vision</div>
+            <p class="mv-card-text">
+              To become Bangladesh's most trusted, innovative, and client-centric real estate developer. We envision a future where NDDL is synonymous with architectural brilliance and sustainable urban development — transforming city skylines while nurturing communities. We aspire to set new benchmarks for design, environmental responsibility, and service excellence that inspire the entire real estate sector.
+            </p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════ CORE VALUES -->
+<section class="values-section section-pad">
+  <div class="container">
+    <div class="values-header" data-aos="fade-up">
+      <span class="section-label">What We Stand For</span>
+      <h2 class="section-title mt-2">Our Core <em>Values</em></h2>
+    </div>
+
+    <div class="row g-4">
+
+      <!-- Quality First -->
+      <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="60">
+        <div class="value-card">
+          <div class="value-icon"><i class="fa-solid fa-gem"></i></div>
+          <div class="value-title">Quality First</div>
+          <p class="value-text">We never compromise on build quality. From structural engineering to interior finishing, every detail is executed to the highest standards using certified, durable materials.</p>
+        </div>
+      </div>
+
+      <!-- On-time Delivery -->
+      <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="120">
+        <div class="value-card">
+          <div class="value-icon"><i class="fa-solid fa-clock"></i></div>
+          <div class="value-title">On-Time Delivery</div>
+          <p class="value-text">We understand that your time is precious. Our rigorous project management systems ensure that every handover happens as scheduled — on time, every time, without exception.</p>
+        </div>
+      </div>
+
+      <!-- Integrity -->
+      <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="180">
+        <div class="value-card">
+          <div class="value-icon"><i class="fa-solid fa-shield-halved"></i></div>
+          <div class="value-title">Integrity</div>
+          <p class="value-text">Honesty and transparency are the foundation of every client relationship we build. We provide clear contracts, accurate information, and zero hidden costs — always.</p>
+        </div>
+      </div>
+
+      <!-- Innovation -->
+      <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="60">
+        <div class="value-card">
+          <div class="value-icon"><i class="fa-solid fa-lightbulb"></i></div>
+          <div class="value-title">Innovation</div>
+          <p class="value-text">We embrace modern architecture, smart home technology, and forward-thinking design principles to create spaces that are contemporary, functional, and future-ready.</p>
+        </div>
+      </div>
+
+      <!-- Sustainability -->
+      <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="120">
+        <div class="value-card">
+          <div class="value-icon"><i class="fa-solid fa-leaf"></i></div>
+          <div class="value-title">Sustainability</div>
+          <p class="value-text">Our eco-conscious construction practices minimize environmental impact. We incorporate green spaces, energy-efficient systems, and sustainable materials in every project we undertake.</p>
+        </div>
+      </div>
+
+      <!-- Customer Care -->
+      <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="180">
+        <div class="value-card">
+          <div class="value-icon"><i class="fa-solid fa-heart"></i></div>
+          <div class="value-title">Customer Care</div>
+          <p class="value-text">Our relationship with clients doesn't end at handover. We provide lifetime after-sales support, maintenance guidance, and a dedicated care team to ensure complete peace of mind.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════ GALLERY -->
+<section class="gallery-section section-pad">
+  <div class="container">
+
+    <div class="gallery-header" data-aos="fade-up">
+      <span class="section-label">Our Portfolio</span>
+      <h2 class="section-title mt-2">Our <em>Legacy</em></h2>
+      <p class="text-muted-nddl mt-3" style="max-width:500px;margin:12px auto 0;">A glimpse into the developments that have shaped skylines and enriched lives across Bangladesh.</p>
+    </div>
+
+    <div class="gallery-grid">
+
+      <div class="gallery-item" data-aos="fade-up" data-aos-delay="40">
+        <img src="assets/images/projects/nddl-peace-tower.webp" alt="NDDL Peace Tower building" loading="lazy">
+        <div class="gallery-item-overlay"></div>
+      </div>
+
+      <div class="gallery-item" data-aos="fade-up" data-aos-delay="80">
+        <img src="assets/images/projects/NextGenLuxuryTower-2.webp" alt="NextGen Luxury Tower building" loading="lazy">
+        <div class="gallery-item-overlay"></div>
+      </div>
+
+      <div class="gallery-item" data-aos="fade-up" data-aos-delay="120">
+        <img src="assets/images/projects/nexus-garden-view.webp" alt="Nexus Garden View building" loading="lazy">
+        <div class="gallery-item-overlay"></div>
+      </div>
+
+      <div class="gallery-item" data-aos="fade-up" data-aos-delay="40">
+        <img src="assets/images/projects/nexus-river-view.webp" alt="Nexus River View building" loading="lazy">
+        <div class="gallery-item-overlay"></div>
+      </div>
+
+      <div class="gallery-item" data-aos="fade-up" data-aos-delay="80">
+        <img src="assets/images/projects/nexus-river-view-1.webp" alt="Nexus River View building" loading="lazy">
+        <div class="gallery-item-overlay"></div>
+      </div>
+
+      <div class="gallery-item" data-aos="fade-up" data-aos-delay="120">
+        <img src="assets/images/projects/nexus-river-view-2.webp" alt="Nexus River View building" loading="lazy">
+        <div class="gallery-item-overlay"></div>
+      </div>
+
+      <div class="gallery-item" data-aos="fade-up" data-aos-delay="40">
+        <img src="assets/images/projects/nexus-river-view-3.webp" alt="Nexus River View building" loading="lazy">
+        <div class="gallery-item-overlay"></div>
+      </div>
+
+      <div class="gallery-item" data-aos="fade-up" data-aos-delay="80">
+        <img src="assets/images/projects/nexus-shopno-bilash.webp" alt="Nexus Shopno Bilash building" loading="lazy">
+        <div class="gallery-item-overlay"></div>
+      </div>
+
+      <div class="gallery-item" data-aos="fade-up" data-aos-delay="120">
+        <img src="assets/images/projects/nexus-south-view.webp" alt="Nexus South View building" loading="lazy">
+        <div class="gallery-item-overlay"></div>
+      </div>
+
+      <div class="gallery-item" data-aos="fade-up" data-aos-delay="40">
+        <img src="assets/images/projects/nexus-tower.webp" alt="Nexus Tower building" loading="lazy">
+        <div class="gallery-item-overlay"></div>
+      </div>
+
+      <div class="gallery-item" data-aos="fade-up" data-aos-delay="80">
+        <img src="assets/images/projects/nexus-tower-600x866-2.webp" alt="Nexus Tower building" loading="lazy">
+        <div class="gallery-item-overlay"></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════ CTA -->
+<section class="cta-about">
+  <div class="cta-about-inner" data-aos="fade-up">
+    <h2 class="cta-title">Ready to Partner with <span>NDDL</span>?</h2>
+    <p class="cta-subtitle">Whether you're looking for your dream home, a commercial investment, or a landowner partnership — we're here to guide you every step of the way.</p>
+    <div class="d-flex gap-3 flex-wrap justify-content-center">
+      <a href="properties.html" class="btn-nddl btn-primary">
+        <i class="fa-solid fa-building" style="font-size:13px;"></i> View Properties
+      </a>
+      <a href="landowner.html" class="btn-nddl btn-outline">
+        <i class="fa-solid fa-handshake" style="font-size:13px;"></i> Landowner Program
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════ FOOTER -->
+<footer class="nddl-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand-name">Next<span>Gen</span> NDDL</div>
+        <p class="footer-desc">Building exceptional homes and commercial spaces across Bangladesh with innovation, integrity, and a legacy of excellence.</p>
+        <div class="social-links">
+          <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" class="social-link" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title">Quick Links</div>
+        <div class="footer-links">
+          <a href="index.html"><i class="fa-solid fa-chevron-right" style="font-size:10px;color:var(--gold);"></i> Home</a>
+          <a href="about.html"><i class="fa-solid fa-chevron-right" style="font-size:10px;color:var(--gold);"></i> About Us</a>
+          <a href="properties.html"><i class="fa-solid fa-chevron-right" style="font-size:10px;color:var(--gold);"></i> Properties</a>
+          <a href="landowner.html"><i class="fa-solid fa-chevron-right" style="font-size:10px;color:var(--gold);"></i> Landowner</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title">Services</div>
+        <div class="footer-links">
+          <a href="referral-program.html"><i class="fa-solid fa-chevron-right" style="font-size:10px;color:var(--gold);"></i> Referral Program</a>
+          <a href="contact.html"><i class="fa-solid fa-chevron-right" style="font-size:10px;color:var(--gold);"></i> Contact Us</a>
+          <a href="#"><i class="fa-solid fa-chevron-right" style="font-size:10px;color:var(--gold);"></i> Privacy Policy</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title">Get in Touch</div>
+        <div class="footer-contact-item">
+          <i class="fa-solid fa-location-dot footer-contact-icon"></i>
+          <span>Khan Apartments, House-13, Road-15, Dhanmondi, Dhaka-1209, Bangladesh</span>
+        </div>
+        <div class="footer-contact-item">
+          <i class="fa-solid fa-phone footer-contact-icon"></i>
+          <span><a href="tel:+8801617929270, +8801711506612">+8801617929270, +8801711506612</a></span>
+        </div>
+        <div class="footer-contact-item">
+          <i class="fa-solid fa-envelope footer-contact-icon"></i>
+          <span><a href="mailto:info@nddlbd.com">info@nddlbd.com</a></span>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copy">© 2026 NextGen Design &amp; Developers Ltd. All rights reserved.</p>
+      <div class="footer-legal">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ═══════════════════════════════════════════════════════ SCRIPTS -->
+<script src="assets/js/jquery.min.js"></script>
+<script src="assets/js/bootstrap.bundle.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  // Initialize AOS
+  AOS.init({ duration: 700, once: true, easing: 'ease-out-cubic', offset: 60 });
+
+  // Navbar scroll effect
+  const nav = document.getElementById('mainNav');
+  window.addEventListener('scroll', () => {
+    nav.classList.toggle('nav-scrolled', window.scrollY > 50);
+  });
+
+  // Mobile nav
+  const hamburger = document.getElementById('navHamburger');
+  const mobileNav = document.getElementById('mobileNav');
+  const mobileClose = document.getElementById('mobileNavClose');
+  if (hamburger && mobileNav) {
+    hamburger.addEventListener('click', () => {
+      mobileNav.classList.add('open');
+      hamburger.classList.add('open');
+      hamburger.setAttribute('aria-expanded', 'true');
+      document.body.style.overflow = 'hidden';
+    });
+    const closeMobile = () => {
+      mobileNav.classList.remove('open');
+      hamburger.classList.remove('open');
+      hamburger.setAttribute('aria-expanded', 'false');
+      document.body.style.overflow = '';
+    };
+    if (mobileClose) mobileClose.addEventListener('click', closeMobile);
+    mobileNav.querySelectorAll('a').forEach(a => a.addEventListener('click', closeMobile));
+  }
+</script>
+
+  
+
+<!-- PRELOADER SCRIPT -->
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+    const preloader = document.getElementById('preloader');
+    if (preloader) {
+      preloader.classList.add('fade-out');
+      setTimeout(() => { preloader.style.display = 'none'; }, 600);
+    }
+  });
+</script>
+
+
+<!-- Floating WhatsApp Icon -->
+<a href="https://wa.me/8801711506612" target="_blank" class="floating-whatsapp" aria-label="Chat with us on WhatsApp">
+  <i class="fab fa-whatsapp"></i>
+</a>
+
+</body>
+</html>

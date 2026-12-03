@@ -1,0 +1,585 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <script>document.documentElement.setAttribute('data-theme', 'dark');</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <title>Management – NextGen Design & Developers Ltd - Management</title>
+  <meta name="description" content="Meet the leadership team and management at NextGen Design & Developers Ltd.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://pythonicshariful.github.io/NextGen-Design-and-Developers-Ltd-Static/management.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Management Team - NextGen Design & Developers Ltd">
+  <meta property="og:description" content="Meet the leadership and management team behind NDDL.">
+  <meta property="og:site_name" content="NextGen Design & Developers Ltd">
+  <link rel="icon" type="image/webp" href="assets/images/fav.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/css/all.min.css">
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+  <link rel="stylesheet" href="assets/css/nddl-main.css?v=2.1">
+  <style>
+    /* ── Page Hero ─────────────────────────────────────── */
+    .page-hero {
+      position: relative;
+      min-height: 400px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      overflow: hidden;
+      background: #07090d;
+    }
+    .page-hero-bg {
+      position: absolute;
+      inset: 0;
+      background-image: url('assets/images/wide_slide_4.webp');
+      background-size: cover;
+      background-position: center;
+      transform: scale(1.05);
+      transition: transform 8s ease;
+    }
+    .page-hero:hover .page-hero-bg { transform: scale(1); }
+    .page-hero-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, rgba(7,9,13,0.95) 0%, rgba(7,9,13,0.85) 52%, rgba(7,9,13,0.65) 100%);
+      backdrop-filter: blur(3px);
+    }
+    .page-hero-content {
+      position: relative;
+      z-index: 2;
+      padding: 120px 20px 60px;
+      max-width: 860px;
+      margin: 0 auto;
+    }
+    .page-hero-content h1 {
+      font-size: clamp(2.4rem, 6vw, 3.8rem);
+      font-weight: 800;
+      color: #f7f4ed !important;
+      letter-spacing: -0.02em;
+      margin-bottom: 16px;
+      text-shadow: 0 8px 40px rgba(0,0,0,0.65);
+    }
+    .page-hero-content h1 span { color: #e2c47a !important; }
+    .breadcrumb-nddl {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    .breadcrumb-nddl li { font-size: 13px; color: rgba(241,237,228,0.82) !important; }
+    .breadcrumb-nddl li a { color: rgba(241,237,228,0.85) !important; text-decoration: none; transition: color 0.2s; }
+    .breadcrumb-nddl li a:hover { color: #e2c47a !important; }
+    .breadcrumb-nddl li.active { color: #e2c47a !important; font-weight: 600; }
+    .breadcrumb-nddl .sep { color: rgba(201,168,76,0.75) !important; font-size: 10px; }
+
+    /* ── Management Section ────────────────────────────── */
+    .management-section {
+      background: var(--bg-dark);
+      padding: 80px 0 96px;
+    }
+    .management-intro {
+      text-align: center;
+      margin-bottom: 60px;
+    }
+    .management-intro .section-label {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 12px;
+      position: relative;
+      padding-left: 28px;
+    }
+    .management-intro .section-label::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 18px;
+      height: 2px;
+      background: var(--gold);
+    }
+    .management-intro h2 {
+      font-size: clamp(1.85rem, 4vw, 2.8rem);
+      font-weight: 800;
+      color: var(--text-primary);
+      line-height: 1.25;
+      margin-bottom: 16px;
+    }
+    .management-intro h2 em {
+      color: var(--gold);
+      font-style: normal;
+    }
+    .management-intro p {
+      color: var(--text-muted);
+      max-width: 720px;
+      margin: 0 auto;
+      font-size: 15px;
+      line-height: 1.8;
+    }
+
+    /* ── Team Cards Grid ───────────────────────────────── */
+    .team-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 28px;
+    }
+    .team-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 36px 24px 30px;
+      text-align: center;
+      transition: all 0.4s var(--ease);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      height: 100%;
+      position: relative;
+      overflow: hidden;
+    }
+    .team-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+      opacity: 0;
+      transition: opacity 0.4s ease;
+    }
+    .team-card:hover {
+      background: var(--bg-glass-strong);
+      border-color: var(--border-gold);
+      transform: translateY(-8px);
+      box-shadow: var(--shadow-lg), 0 0 25px rgba(201,168,76,0.12);
+    }
+    .team-card:hover::before { opacity: 1; }
+    .team-avatar-wrap {
+      position: relative;
+      width: 150px;
+      height: 150px;
+      margin: 0 auto 22px;
+      border-radius: 50%;
+      padding: 5px;
+      background: linear-gradient(135deg, rgba(201,168,76,0.5), rgba(201,168,76,0.1));
+      box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+      transition: transform 0.4s ease;
+    }
+    .team-card:hover .team-avatar-wrap {
+      transform: scale(1.05);
+      background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+    }
+    .team-avatar-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 50%;
+      background: var(--bg-deep);
+      display: block;
+    }
+    .team-name {
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: var(--text-primary);
+      margin-bottom: 6px;
+      letter-spacing: -0.01em;
+    }
+    .team-title {
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--gold);
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      line-height: 1.5;
+    }
+
+    /* ── CTA Section ───────────────────────────────────── */
+    .cta-management {
+      position: relative;
+      background: linear-gradient(135deg, #0c0f14 0%, #111520 100%);
+      padding: 88px 20px;
+      text-align: center;
+      overflow: hidden;
+    }
+    .cta-management::before {
+      content: '';
+      position: absolute;
+      top: -80px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 600px;
+      height: 600px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(201,168,76,0.08) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    .cta-management-inner { position: relative; z-index: 2; }
+    .cta-title {
+      font-size: clamp(1.8rem, 4.5vw, 2.8rem);
+      font-weight: 800;
+      color: #f1ede4 !important;
+      letter-spacing: -0.02em;
+      margin-bottom: 14px;
+    }
+    .cta-title span { color: #c9a84c !important; }
+    .cta-subtitle { font-size: 15px; color: rgba(241,237,228,0.88) !important; margin-bottom: 40px; max-width: 540px; margin-left: auto; margin-right: auto; }
+    .btn-nddl {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 14px 32px;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      text-decoration: none;
+      transition: all 0.3s ease;
+      cursor: pointer;
+      border: none;
+    }
+    .btn-nddl.btn-primary {
+      background: linear-gradient(135deg, #c9a84c, #a8873c);
+      color: #07090d;
+      box-shadow: 0 6px 24px rgba(201,168,76,0.3);
+    }
+    .btn-nddl.btn-primary:hover {
+      background: linear-gradient(135deg, #d4b562, #c9a84c);
+      transform: translateY(-2px);
+      box-shadow: 0 10px 32px rgba(201,168,76,0.4);
+      color: #07090d;
+    }
+    .btn-nddl.btn-outline {
+      background: transparent;
+      color: #c9a84c;
+      border: 1.5px solid rgba(201,168,76,0.6);
+    }
+    .btn-nddl.btn-outline:hover {
+      background: rgba(201,168,76,0.1);
+      border-color: #c9a84c;
+      transform: translateY(-2px);
+      color: #c9a84c;
+    }
+  </style>
+
+  <!-- Dynamic Canonical and OG -->
+  <link rel="canonical" href="https://pythonicshariful.github.io/NextGen-Design-and-Developers-Ltd-Static/management.html">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://pythonicshariful.github.io/NextGen-Design-and-Developers-Ltd-Static/management.html">
+  <meta property="og:title" content="Management – NextGen Design & Developers Ltd">
+  <meta property="og:description" content="Meet the leadership team and management at NextGen Design & Developers Ltd.">
+  <meta property="og:image" content="https://pythonicshariful.github.io/NextGen-Design-and-Developers-Ltd-Staticassets/images/transparent-logo.webp">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Structured Data JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "RealEstateAgent",
+    "name": "NextGen Design & Developers Ltd.",
+    "image": "https://pythonicshariful.github.io/NextGen-Design-and-Developers-Ltd-Staticassets/images/transparent-logo.webp",
+    "url": "https://pythonicshariful.github.io/NextGen-Design-and-Developers-Ltd-Static",
+    "telephone": "+8801617929270, +8801711506612",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Khan Apartments, House-13, Road-15, Dhanmondi, Dhaka-1209, Bangladesh",
+      "addressCountry": "BD"
+    }
+  }
+  </script>
+
+</head>
+<body>
+
+<!-- PRELOADER -->
+<div class="nddl-preloader" id="preloader">
+  <img src="assets/images/transparent-logo.webp" alt="NDDL Logo" class="loader-logo">
+  <div class="loader-spinner"></div>
+</div>
+
+
+
+<!-- ═══════════════════════════════════════════════════════ NAVBAR -->
+<nav class="nddl-nav" id="mainNav">
+  <div class="container">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo" aria-label="NDDL Home">
+        <img loading="lazy" decoding="async" src="assets/images/transparent-logo.webp" alt="NDDL Logo" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+        <span class="nav-logo-text" style="display:none;">N<span>DDL</span></span>
+      </a>
+      <div class="nav-links" role="navigation" aria-label="Main navigation">
+        <a href="index.html" >Home</a>
+        <a href="about.html" >About</a>
+        <a href="management.html" class="active">Management</a>
+        <a href="properties.html" >Properties</a>
+        <a href="landowner.html" >Landowner</a>
+        <a href="referral-program.html" >Referral</a>
+      </div>
+      <div class="nav-cta d-flex gap-16" style="display:flex!important;gap:12px;align-items:center;">
+        <a href="contact.html" class="btn-nddl btn-primary" style="padding:10px 22px;font-size:11px;">Get in Touch</a>
+        <button class="nav-hamburger" id="navHamburger" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- Mobile Navigation Drawer -->
+<div class="mobile-nav" id="mobileNav" role="dialog" aria-modal="true" aria-label="Mobile navigation">
+  <button class="mobile-nav-close" id="mobileNavClose" aria-label="Close menu"><i class="fa-solid fa-xmark"></i></button>
+  <a href="index.html" >Home</a>
+  <a href="about.html" >About Us</a>
+  <a href="management.html" style="color:var(--gold)">Management</a>
+  <a href="properties.html" >Properties</a>
+  <a href="landowner.html" >Landowner</a>
+  <a href="referral-program.html" >Referral</a>
+  <a href="contact.html" >Contact</a>
+</div>
+
+<!-- ═══════════════════════════════════════════════════════ PAGE HERO -->
+<section class="page-hero" aria-label="Management Hero">
+  <div class="page-hero-bg" role="img" aria-label="Management background"></div>
+  <div class="page-hero-overlay"></div>
+  <div class="page-hero-content">
+    <h1 data-aos="fade-up" data-aos-duration="800">Management <span>Team</span></h1>
+    <nav aria-label="Breadcrumb" data-aos="fade-up" data-aos-delay="120">
+      <ol class="breadcrumb-nddl">
+        <li><a href="index.html">Home</a></li>
+        <li class="sep"><i class="fa-solid fa-chevron-right" style="font-size:9px;"></i></li>
+        <li class="active">Management</li>
+      </ol>
+    </nav>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════ MANAGEMENT SECTION -->
+<section class="management-section">
+  <div class="container">
+
+    <div class="management-intro" data-aos="fade-up">
+      <span class="section-label">Leadership</span>
+      <h2>Built for Trust, Built to <em>Deliver</em></h2>
+      <p>Our management team brings decades of experience in real estate development, architectural engineering, finance, and client care — working together to build landmark projects across Bangladesh.</p>
+    </div>
+
+    <div class="team-grid">
+      
+      <div class="team-card" data-aos="fade-up" data-aos-delay="60">
+        <div class="team-avatar-wrap">
+          <img src="assets/images/management/arif-sultan-mahmud.webp" alt="Arif Sultan Mahmud" loading="lazy" onerror="this.src='assets/images/fav.webp'">
+        </div>
+        <div class="team-name">Arif Sultan Mahmud</div>
+        <div class="team-title">Chairman</div>
+      </div>
+      
+      <div class="team-card" data-aos="fade-up" data-aos-delay="140">
+        <div class="team-avatar-wrap">
+          <img src="assets/images/management/engr-md-ariful-islam.webp" alt="Engr. Md Ariful Islam" loading="lazy" onerror="this.src='assets/images/fav.webp'">
+        </div>
+        <div class="team-name">Engr. Md Ariful Islam</div>
+        <div class="team-title">Managing Director</div>
+      </div>
+      
+      <div class="team-card" data-aos="fade-up" data-aos-delay="220">
+        <div class="team-avatar-wrap">
+          <img src="assets/images/management/s-m-jannatul-islam.webp" alt="S.M. Jannatul Islam" loading="lazy" onerror="this.src='assets/images/fav.webp'">
+        </div>
+        <div class="team-name">S.M. Jannatul Islam</div>
+        
+      </div>
+      
+      <div class="team-card" data-aos="fade-up" data-aos-delay="300">
+        <div class="team-avatar-wrap">
+          <img src="assets/images/management/md-azizullah.webp" alt="Md. Azizullah" loading="lazy" onerror="this.src='assets/images/fav.webp'">
+        </div>
+        <div class="team-name">Md. Azizullah</div>
+        <div class="team-title">Director</div>
+      </div>
+      
+      <div class="team-card" data-aos="fade-up" data-aos-delay="60">
+        <div class="team-avatar-wrap">
+          <img src="assets/images/management/mohammed-nazim-uddin.webp" alt="Mohammed Nazim Uddin" loading="lazy" onerror="this.src='assets/images/fav.webp'">
+        </div>
+        <div class="team-name">Mohammed Nazim Uddin</div>
+        <div class="team-title">Director</div>
+      </div>
+      
+      <div class="team-card" data-aos="fade-up" data-aos-delay="140">
+        <div class="team-avatar-wrap">
+          <img src="assets/images/management/saleh-ahmed.webp" alt="Saleh Ahmed" loading="lazy" onerror="this.src='assets/images/fav.webp'">
+        </div>
+        <div class="team-name">Saleh Ahmed</div>
+        <div class="team-title">Director</div>
+      </div>
+      
+      <div class="team-card" data-aos="fade-up" data-aos-delay="220">
+        <div class="team-avatar-wrap">
+          <img src="assets/images/management/md-golam-sarowar.webp" alt="Md. Golam Sarowar" loading="lazy" onerror="this.src='assets/images/fav.webp'">
+        </div>
+        <div class="team-name">Md. Golam Sarowar</div>
+        <div class="team-title">Director</div>
+      </div>
+      
+      <div class="team-card" data-aos="fade-up" data-aos-delay="300">
+        <div class="team-avatar-wrap">
+          <img src="assets/images/management/mohammad-shamim-chowdhury.webp" alt="Mohammad Shamim Chowdhury" loading="lazy" onerror="this.src='assets/images/fav.webp'">
+        </div>
+        <div class="team-name">Mohammad Shamim Chowdhury</div>
+        <div class="team-title">Director</div>
+      </div>
+      
+      <div class="team-card" data-aos="fade-up" data-aos-delay="60">
+        <div class="team-avatar-wrap">
+          <img src="assets/images/management/md-mafuzur-rahman.webp" alt="Md Mafuzur Rahman" loading="lazy" onerror="this.src='assets/images/fav.webp'">
+        </div>
+        <div class="team-name">Md Mafuzur Rahman</div>
+        
+      </div>
+      
+    </div>
+
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════ CTA SECTION -->
+<section class="cta-management">
+  <div class="cta-management-inner" data-aos="fade-up">
+    <h2 class="cta-title">Ready to Partner with <span>NDDL</span>?</h2>
+    <p class="cta-subtitle">Whether you're looking for your dream home, a commercial investment, or a landowner partnership — our team is here to assist you every step of the way.</p>
+    <div class="d-flex gap-3 flex-wrap justify-content-center">
+      <a href="contact.html" class="btn-nddl btn-primary">
+        <i class="fa-solid fa-envelope" style="font-size:13px;"></i> Get in Touch
+      </a>
+      <a href="properties.html" class="btn-nddl btn-outline">
+        <i class="fa-solid fa-building" style="font-size:13px;"></i> View Properties
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════ FOOTER -->
+<footer class="nddl-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand-name">Next<span>Gen</span> NDDL</div>
+        <p class="footer-desc">Building exceptional homes and commercial spaces across Bangladesh with innovation, integrity, and a legacy of excellence.</p>
+        <div class="social-links">
+          <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" class="social-link" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title">Quick Links</div>
+        <div class="footer-links">
+          <a href="index.html"><i class="fa-solid fa-chevron-right" style="font-size:10px;color:var(--gold);"></i> Home</a>
+          <a href="about.html"><i class="fa-solid fa-chevron-right" style="font-size:10px;color:var(--gold);"></i> About Us</a>
+          <a href="properties.html"><i class="fa-solid fa-chevron-right" style="font-size:10px;color:var(--gold);"></i> Properties</a>
+          <a href="landowner.html"><i class="fa-solid fa-chevron-right" style="font-size:10px;color:var(--gold);"></i> Landowner</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title">Services</div>
+        <div class="footer-links">
+          <a href="referral-program.html"><i class="fa-solid fa-chevron-right" style="font-size:10px;color:var(--gold);"></i> Referral Program</a>
+          <a href="contact.html"><i class="fa-solid fa-chevron-right" style="font-size:10px;color:var(--gold);"></i> Contact Us</a>
+          <a href="#"><i class="fa-solid fa-chevron-right" style="font-size:10px;color:var(--gold);"></i> Privacy Policy</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title">Get in Touch</div>
+        <div class="footer-contact-item">
+          <i class="fa-solid fa-location-dot footer-contact-icon"></i>
+          <span>Khan Apartments, House-13, Road-15, Dhanmondi, Dhaka-1209, Bangladesh</span>
+        </div>
+        <div class="footer-contact-item">
+          <i class="fa-solid fa-phone footer-contact-icon"></i>
+          <span><a href="tel:+8801617929270, +8801711506612">+8801617929270, +8801711506612</a></span>
+        </div>
+        <div class="footer-contact-item">
+          <i class="fa-solid fa-envelope footer-contact-icon"></i>
+          <span><a href="mailto:info@nddlbd.com">info@nddlbd.com</a></span>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copy">© 2026 NextGen Design &amp; Developers Ltd. All rights reserved.</p>
+      <div class="footer-legal">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ═══════════════════════════════════════════════════════ SCRIPTS -->
+<script src="assets/js/jquery.min.js"></script>
+<script src="assets/js/bootstrap.bundle.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  // Initialize AOS
+  AOS.init({ duration: 700, once: true, easing: 'ease-out-cubic', offset: 60 });
+
+  // Navbar scroll effect
+  const nav = document.getElementById('mainNav');
+  window.addEventListener('scroll', () => {
+    nav.classList.toggle('nav-scrolled', window.scrollY > 50);
+  });
+
+  // Mobile nav
+  const hamburger = document.getElementById('navHamburger');
+  const mobileNav = document.getElementById('mobileNav');
+  const mobileClose = document.getElementById('mobileNavClose');
+  if (hamburger && mobileNav) {
+    hamburger.addEventListener('click', () => {
+      mobileNav.classList.add('open');
+      hamburger.classList.add('open');
+      hamburger.setAttribute('aria-expanded', 'true');
+      document.body.style.overflow = 'hidden';
+    });
+    const closeMobile = () => {
+      mobileNav.classList.remove('open');
+      hamburger.classList.remove('open');
+      hamburger.setAttribute('aria-expanded', 'false');
+      document.body.style.overflow = '';
+    };
+    if (mobileClose) mobileClose.addEventListener('click', closeMobile);
+    mobileNav.querySelectorAll('a').forEach(a => a.addEventListener('click', closeMobile));
+  }
+</script>
+
+
+
+<!-- PRELOADER SCRIPT -->
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+    const preloader = document.getElementById('preloader');
+    if (preloader) {
+      preloader.classList.add('fade-out');
+      setTimeout(() => { preloader.style.display = 'none'; }, 600);
+    }
+  });
+</script>
+
+
+<!-- Floating WhatsApp Icon -->
+<a href="https://wa.me/8801711506612" target="_blank" class="floating-whatsapp" aria-label="Chat with us on WhatsApp">
+  <i class="fab fa-whatsapp"></i>
+</a>
+
+</body>
+</html>
